@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5efe2">
+  <meta name="description" content="Fivefold — a crisp daily five-letter word game.">
+  <title>Fivefold</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./" aria-label="Fivefold home">
+        <span class="mark" aria-hidden="true"><i>F</i><i>I</i><i>V</i><i>E</i></span>
+        <span>FIVEFOLD<small>Daily word game</small></span>
+      </a>
+      <button class="new-game" id="new-game" type="button">New word <span aria-hidden="true">↗</span></button>
+    </header>
+
+    <section class="intro" aria-labelledby="game-title">
+      <p class="eyebrow">A SMALL DAILY RITUAL</p>
+      <h1 id="game-title">Find the word.<br><em>Six tries.</em></h1>
+      <p>Each guess reveals what’s in place, what belongs elsewhere, and what isn’t in today’s word.</p>
+      <div class="legend" aria-label="Tile color legend">
+        <span><i class="dot exact"></i>Exact</span>
+        <span><i class="dot present"></i>Elsewhere</span>
+        <span><i class="dot absent"></i>Not in word</span>
+      </div>
+    </section>
+
+    <section class="game" aria-label="Fivefold game">
+      <div class="game-topline">
+        <span id="round-label">TODAY’S PUZZLE</span>
+        <span id="attempt-label">GUESS 1 OF 6</span>
+      </div>
+      <div id="board" class="board" role="grid" aria-label="Guess board"></div>
+      <p id="status" class="status" role="status" aria-live="polite">Type a five-letter word</p>
+      <div id="keyboard" class="keyboard" aria-label="On-screen keyboard"></div>
+    </section>
+  </main>
+
+  <footer><span>FIVE LETTERS. ONE QUIET MINUTE.</span><span>Made for word people.</span></footer>
+</body>
+</html>
