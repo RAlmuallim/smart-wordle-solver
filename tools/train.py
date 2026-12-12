@@ -78,7 +78,7 @@ export = {
         "generatedGames": {name: len(words) for name, words in metadata["generatedGames"].items()},
     },
 }
-model_path = ROOT / "dist" / "neural-model.json"
+model_path = ROOT / "public" / "neural-model.json"
 temporary = model_path.with_suffix(".json.tmp")
 temporary.write_text(json.dumps(export, separators=(",", ":")), encoding="utf-8")
 temporary.replace(model_path)

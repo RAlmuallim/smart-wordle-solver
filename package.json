@@ -1,0 +1,9 @@
+{
+  "name": "fivefold",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs --open",
+    "test": "node score.test.cjs && node guess.test.cjs && node solver.test.cjs",
+    "benchmark": "node tools/benchmark.cjs"
+  }
+}

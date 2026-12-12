@@ -1,12 +1,12 @@
 const fs = require("node:fs");
 const path = require("node:path");
-const core = require("../dist/solver-core.js");
-const benchmark = require("../dist/solver-benchmark.js");
-const answers = require("../dist/answers.js");
-const guesses = require("../dist/word-list.js");
-const model = require("../dist/neural-model.json");
+const core = require("../public/solver-core.js");
+const benchmark = require("../public/solver-benchmark.js");
+const answers = require("../public/answers.js");
+const guesses = require("../public/word-list.js");
+const model = require("../public/neural-model.json");
 const solver = core.createSolver(answers, guesses, model);
 const report = benchmark.run(core, solver, answers, event => console.log(`${event.method}: ${event.completed}/${event.total}`));
 report.modelTraining = model.training;
-fs.writeFileSync(path.join(__dirname, "../dist/benchmark-results.json"), JSON.stringify(report, null, 2));
+fs.writeFileSync(path.join(__dirname, "../public/benchmark-results.json"), JSON.stringify(report, null, 2));
 console.table(report.results.map(({method,winRate,averageGuessesOnWins,failures,meanDecisionMs}) => ({method,winRate,averageGuessesOnWins,failures,meanDecisionMs})));

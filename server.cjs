@@ -5,7 +5,7 @@ const { spawn } = require("node:child_process");
 
 const host = "127.0.0.1";
 const port = 4173;
-const root = path.join(__dirname, "dist");
+const root = path.join(__dirname, "public");
 const files = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/index.html": ["index.html", "text/html; charset=utf-8"],

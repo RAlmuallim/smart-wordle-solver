@@ -1,8 +1,8 @@
 const fs = require("node:fs");
 const path = require("node:path");
-const core = require("../dist/solver-core.js");
-const answers = require("../dist/answers.js");
-const guesses = require("../dist/word-list.js");
+const core = require("../public/solver-core.js");
+const answers = require("../public/answers.js");
+const guesses = require("../public/word-list.js");
 const output = path.join(__dirname, "../.solver-cache/training");
 const solver = core.createSolver(answers, guesses);
 const splits = core.splitAnswers(answers);

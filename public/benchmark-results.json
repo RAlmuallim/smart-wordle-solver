@@ -235,7 +235,7 @@
     "pecan"
   ],
   "timing": "Warm decisions; first-move computation reported separately. Includes filtering and ranking, excludes UI delay and model loading.",
-  "generatedAt": "2026-10-21T12:41:39.252Z",
+  "generatedAt": "2026-12-12T11:45:09.024Z",
   "results": [
     {
       "method": "entropy",
@@ -245,8 +245,8 @@
       "winRate": 1,
       "averageGuessesOnWins": 3.4242424242424243,
       "averageAttempts": 3.4242424242424243,
-      "meanDecisionMs": 11.34586384323641,
-      "coldStartMs": 2356.7392999999997,
+      "meanDecisionMs": 8.465648925410873,
+      "coldStartMs": 2309.432,
       "details": [
         {
           "answer": "maize",
@@ -2664,41 +2664,39 @@
       "wins": 231,
       "failures": 0,
       "winRate": 1,
-      "averageGuessesOnWins": 3.7705627705627704,
-      "averageAttempts": 3.7705627705627704,
-      "meanDecisionMs": 36.57502445464991,
-      "coldStartMs": 87.85989999999947,
+      "averageGuessesOnWins": 3.4545454545454546,
+      "averageAttempts": 3.4545454545454546,
+      "meanDecisionMs": 34.87841967418558,
+      "coldStartMs": 80.2531999999992,
       "details": [
         {
           "answer": "maize",
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "clung",
-            "womby",
+            "tarse",
+            "gulch",
+            "meiny",
             "maize"
           ]
         },
         {
           "answer": "grope",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "rorie",
+            "tarse",
+            "poind",
             "grope"
           ]
         },
         {
           "answer": "druid",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "gulfs",
+            "tarse",
+            "coign",
             "druid"
           ]
         },
@@ -2707,21 +2705,18 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "colin",
+            "tarse",
+            "aloud",
             "aptly"
           ]
         },
         {
           "answer": "brunt",
           "solved": true,
-          "guesses": 6,
+          "guesses": 3,
           "words": [
-            "sater",
-            "firth",
-            "cruor",
-            "tunny",
-            "buggy",
+            "tarse",
+            "biont",
             "brunt"
           ]
         },
@@ -2730,9 +2725,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "dooly",
+            "fjeld",
             "dolly"
           ]
         },
@@ -2741,20 +2736,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "bumph",
+            "funky",
             "bunny"
           ]
         },
         {
           "answer": "prong",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "pagod",
+            "tarse",
+            "coign",
             "prong"
           ]
         },
@@ -2763,9 +2757,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "blech",
+            "tarse",
+            "dinlo",
+            "cello",
             "hello"
           ]
         },
@@ -2774,9 +2768,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "chino",
-            "aloud",
+            "tarse",
+            "pinot",
+            "sloth",
             "sooth"
           ]
         },
@@ -2785,8 +2779,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "tunic",
+            "tarse",
+            "linky",
             "tacit"
           ]
         },
@@ -2795,31 +2789,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "crony",
-            "lucid",
+            "tarse",
+            "coign",
+            "fauld",
             "quirk"
           ]
         },
         {
           "answer": "wispy",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "nisus",
-            "deoch",
+            "tarse",
+            "pinol",
             "wispy"
           ]
         },
         {
           "answer": "belie",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "bathe",
+            "tarse",
+            "dinlo",
             "belie"
           ]
         },
@@ -2828,7 +2820,7 @@
           "solved": true,
           "guesses": 2,
           "words": [
-            "sater",
+            "tarse",
             "agree"
           ]
         },
@@ -2837,9 +2829,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "bemud",
+            "blood",
             "flood"
           ]
         },
@@ -2848,31 +2840,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "banya",
-            "clomp",
+            "tarse",
+            "mincy",
+            "cabal",
             "cacao"
           ]
         },
         {
           "answer": "slang",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "chalk",
-            "algin",
+            "tarse",
+            "planc",
             "slang"
           ]
         },
         {
           "answer": "extol",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "fiche",
-            "epoxy",
+            "tarse",
+            "doilt",
             "extol"
           ]
         },
@@ -2881,8 +2871,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "deign",
+            "tarse",
+            "dinlo",
             "nudge"
           ]
         },
@@ -2891,9 +2881,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
-            "bluff",
+            "music",
             "sushi"
           ]
         },
@@ -2902,8 +2892,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "olein",
+            "tarse",
+            "doilt",
             "filet"
           ]
         },
@@ -2912,9 +2902,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "aloin",
-            "macka",
+            "tarse",
+            "colin",
+            "amply",
             "plaza"
           ]
         },
@@ -2923,20 +2913,19 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "chark",
+            "tarse",
+            "chank",
             "spark"
           ]
         },
         {
           "answer": "gummy",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "mumph",
-            "midgy",
+            "dumpy",
             "gummy"
           ]
         },
@@ -2945,8 +2934,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "aloin",
+            "tarse",
+            "colin",
             "viola"
           ]
         },
@@ -2955,41 +2944,40 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "colin",
-            "duett",
+            "tarse",
+            "litho",
+            "count",
             "mount"
           ]
         },
         {
           "answer": "small",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "chalk",
+            "tarse",
+            "planc",
+            "shall",
             "small"
           ]
         },
         {
           "answer": "skimp",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
-            "picky",
             "skimp"
           ]
         },
         {
           "answer": "olive",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "vouch",
+            "tarse",
+            "dinlo",
             "olive"
           ]
         },
@@ -2998,8 +2986,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "plein",
+            "tarse",
+            "speel",
             "shied"
           ]
         },
@@ -3008,20 +2996,18 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "terce",
+            "tarse",
+            "trace",
             "trade"
           ]
         },
         {
           "answer": "rogue",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "doing",
-            "rufus",
+            "tarse",
+            "poind",
             "rogue"
           ]
         },
@@ -3030,9 +3016,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "leach",
-            "peple",
+            "tarse",
+            "alang",
+            "elate",
             "plate"
           ]
         },
@@ -3041,9 +3027,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "genae",
-            "moldy",
+            "tarse",
+            "medal",
+            "began",
             "kebab"
           ]
         },
@@ -3052,21 +3038,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "milch",
+            "chirl",
             "charm"
           ]
         },
         {
           "answer": "baler",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "pager",
-            "raker",
-            "belve",
+            "tarse",
+            "pigly",
             "baler"
           ]
         },
@@ -3075,8 +3059,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "shonk",
+            "tarse",
+            "sedan",
             "ashen"
           ]
         },
@@ -3085,8 +3069,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "terce",
+            "tarse",
+            "crest",
             "wrest"
           ]
         },
@@ -3095,7 +3079,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
             "sloop"
           ]
@@ -3103,11 +3087,10 @@
         {
           "answer": "snoop",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
-            "uncap",
             "snoop"
           ]
         },
@@ -3116,18 +3099,17 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "union",
+            "tarse",
+            "peels",
             "islet"
           ]
         },
         {
           "answer": "trace",
           "solved": true,
-          "guesses": 3,
+          "guesses": 2,
           "words": [
-            "sater",
-            "terce",
+            "tarse",
             "trace"
           ]
         },
@@ -3136,31 +3118,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "dinlo",
-            "revow",
+            "tarse",
+            "lined",
+            "lever",
             "lower"
           ]
         },
         {
           "answer": "fussy",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "nisus",
-            "chaff",
+            "tarse",
+            "slosh",
             "fussy"
           ]
         },
         {
           "answer": "couch",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "fudgy",
             "couch"
           ]
         },
@@ -3169,30 +3149,30 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "whelp",
+            "tarse",
+            "peels",
             "sheet"
           ]
         },
         {
           "answer": "nutty",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "dicto",
-            "arpen",
+            "tarse",
+            "litho",
             "nutty"
           ]
         },
         {
           "answer": "buyer",
           "solved": true,
-          "guesses": 4,
+          "guesses": 5,
           "words": [
-            "sater",
-            "dinlo",
-            "buffy",
+            "tarse",
+            "lined",
+            "whomp",
+            "feyer",
             "buyer"
           ]
         },
@@ -3201,7 +3181,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "chawl",
             "hater"
           ]
@@ -3211,28 +3191,30 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "karat",
+            "tarse",
+            "smart",
             "stark"
           ]
         },
         {
           "answer": "slump",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
+            "lupus",
             "slump"
           ]
         },
         {
           "answer": "leggy",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "deign",
+            "tarse",
+            "dinlo",
+            "bedew",
             "leggy"
           ]
         },
@@ -3241,8 +3223,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "chank",
+            "tarse",
+            "sedan",
             "speak"
           ]
         },
@@ -3251,9 +3233,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "banya",
-            "child",
+            "tarse",
+            "mincy",
+            "candy",
             "canny"
           ]
         },
@@ -3262,54 +3244,52 @@
           "solved": true,
           "guesses": 5,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "pully",
-            "bifid",
+            "badly",
+            "fully",
             "gully"
           ]
         },
         {
           "answer": "shore",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "impro",
-            "wench",
+            "tarse",
+            "pinch",
             "shore"
           ]
         },
         {
           "answer": "stuff",
           "solved": true,
-          "guesses": 4,
+          "guesses": 5,
           "words": [
-            "sater",
-            "chino",
-            "daffy",
+            "tarse",
+            "pinot",
+            "bludy",
+            "stuck",
             "stuff"
           ]
         },
         {
           "answer": "quote",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "dente",
-            "quich",
+            "tarse",
+            "built",
             "quote"
           ]
         },
         {
           "answer": "frond",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "pagod",
+            "tarse",
+            "coign",
             "frond"
           ]
         },
@@ -3318,31 +3298,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "dente",
-            "whilk",
+            "tarse",
+            "doilt",
+            "befog",
             "inept"
           ]
         },
         {
           "answer": "could",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "duddy",
             "could"
           ]
         },
         {
           "answer": "mirth",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "firth",
-            "begem",
+            "tarse",
+            "bingy",
             "mirth"
           ]
         },
@@ -3351,8 +3329,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "aloin",
+            "tarse",
+            "colin",
             "anvil"
           ]
         },
@@ -3361,8 +3339,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "lense",
+            "tarse",
+            "sedan",
             "essay"
           ]
         },
@@ -3371,19 +3349,20 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "koiwi",
+            "brain",
             "brawn"
           ]
         },
         {
           "answer": "ether",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "bough",
+            "tarse",
+            "rouet",
+            "deter",
             "ether"
           ]
         },
@@ -3392,9 +3371,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "pudge",
+            "lipid",
             "pupil"
           ]
         },
@@ -3403,33 +3382,31 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "plouk",
+            "tarse",
+            "dinlo",
+            "beech",
             "check"
           ]
         },
         {
           "answer": "winch",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "fling",
-            "kapow",
+            "whiff",
             "winch"
           ]
         },
         {
           "answer": "yearn",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "beare",
-            "lymph",
-            "yawny",
+            "tarse",
+            "medal",
+            "weary",
             "yearn"
           ]
         },
@@ -3438,10 +3415,10 @@
           "solved": true,
           "guesses": 5,
           "words": [
-            "sater",
-            "modin",
-            "blech",
-            "lapje",
+            "tarse",
+            "dinlo",
+            "bedew",
+            "excel",
             "expel"
           ]
         },
@@ -3450,20 +3427,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "colin",
-            "fowth",
+            "tarse",
+            "litho",
+            "awned",
             "width"
           ]
         },
         {
           "answer": "fancy",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "banya",
-            "child",
+            "tarse",
+            "mincy",
             "fancy"
           ]
         },
@@ -3472,9 +3448,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "crony",
-            "uvula",
+            "tarse",
+            "cymol",
+            "curry",
             "curvy"
           ]
         },
@@ -3483,9 +3459,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "nisus",
-            "oomph",
+            "tarse",
+            "pinol",
+            "humus",
             "mucus"
           ]
         },
@@ -3494,9 +3470,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "banya",
-            "clomp",
+            "tarse",
+            "mincy",
+            "magma",
             "madam"
           ]
         },
@@ -3505,52 +3481,52 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "bumph",
+            "funky",
             "nymph"
           ]
         },
         {
           "answer": "karma",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "lordy",
-            "phoca",
+            "tarse",
+            "lymph",
             "karma"
           ]
         },
         {
           "answer": "fauna",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "banya",
+            "tarse",
+            "mincy",
+            "naval",
             "fauna"
           ]
         },
         {
           "answer": "stood",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "chino",
-            "poyou",
-            "afald",
+            "tarse",
+            "pinot",
             "stood"
           ]
         },
         {
           "answer": "women",
           "solved": true,
-          "guesses": 3,
+          "guesses": 5,
           "words": [
-            "sater",
-            "modin",
+            "tarse",
+            "dinlo",
+            "coven",
+            "woken",
             "women"
           ]
         },
@@ -3559,43 +3535,40 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "broil",
-            "giver",
+            "tarse",
+            "brond",
+            "chirl",
             "vicar"
           ]
         },
         {
           "answer": "prune",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "gundi",
+            "tarse",
+            "poind",
             "prune"
           ]
         },
         {
           "answer": "great",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "terce",
-            "aglet",
+            "tarse",
+            "alert",
             "great"
           ]
         },
         {
           "answer": "guppy",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "mumph",
-            "puggy",
+            "dumpy",
             "guppy"
           ]
         },
@@ -3604,41 +3577,40 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "crony",
-            "mirrl",
+            "tarse",
+            "cymol",
+            "burly",
             "girly"
           ]
         },
         {
           "answer": "eerie",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "mungi",
+            "tarse",
+            "genio",
             "eerie"
           ]
         },
         {
           "answer": "melee",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "modin",
+            "tarse",
+            "dinlo",
+            "fluke",
             "melee"
           ]
         },
         {
           "answer": "chief",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "modin",
-            "chill",
+            "tarse",
+            "dinlo",
             "chief"
           ]
         },
@@ -3647,8 +3619,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "clash",
+            "tarse",
+            "planc",
             "chaos"
           ]
         },
@@ -3657,42 +3629,40 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "regma",
+            "rumba",
             "umbra"
           ]
         },
         {
           "answer": "modem",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "modin",
-            "locum",
+            "tarse",
+            "dinlo",
             "modem"
           ]
         },
         {
           "answer": "unlit",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "colin",
+            "tarse",
+            "litho",
+            "bling",
             "unlit"
           ]
         },
         {
           "answer": "crime",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "doing",
-            "combs",
+            "tarse",
+            "poind",
             "crime"
           ]
         },
@@ -3701,61 +3671,58 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "aloin",
-            "ladoo",
+            "tarse",
+            "colin",
+            "afoul",
             "aloud"
           ]
         },
         {
           "answer": "filer",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "dinlo",
-            "fever",
+            "tarse",
+            "lined",
             "filer"
           ]
         },
         {
           "answer": "drone",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "doing",
+            "tarse",
+            "poind",
             "drone"
           ]
         },
         {
           "answer": "egret",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "thing",
-            "grego",
+            "tarse",
+            "beret",
             "egret"
           ]
         },
         {
           "answer": "visor",
           "solved": true,
-          "guesses": 2,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
+            "chino",
             "visor"
           ]
         },
         {
           "answer": "range",
           "solved": true,
-          "guesses": 3,
+          "guesses": 2,
           "words": [
-            "sater",
-            "larga",
+            "tarse",
             "range"
           ]
         },
@@ -3764,8 +3731,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "beare",
+            "tarse",
+            "drack",
             "argue"
           ]
         },
@@ -3774,31 +3741,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "blech",
+            "tarse",
+            "dinlo",
+            "bedew",
             "welch"
           ]
         },
         {
           "answer": "kappa",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "banya",
-            "guimp",
+            "tarse",
+            "mincy",
             "kappa"
           ]
         },
         {
           "answer": "oaken",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "cavel",
-            "woopy",
+            "tarse",
+            "lynch",
             "oaken"
           ]
         },
@@ -3807,9 +3772,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "gilpy",
+            "clype",
             "cramp"
           ]
         },
@@ -3818,9 +3783,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "pinol",
-            "bluff",
+            "tarse",
+            "slosh",
+            "shush",
             "swish"
           ]
         },
@@ -3829,19 +3794,20 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "whelp",
-            "aloft",
+            "tarse",
+            "peels",
+            "sleet",
             "steel"
           ]
         },
         {
           "answer": "penal",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "genae",
+            "tarse",
+            "medal",
+            "afanc",
             "penal"
           ]
         },
@@ -3850,20 +3816,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "milch",
+            "chirl",
             "wharf"
           ]
         },
         {
           "answer": "adept",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "leach",
-            "pownd",
+            "tarse",
+            "penal",
             "adept"
           ]
         },
@@ -3872,20 +3837,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "jacky",
+            "juicy",
             "which"
           ]
         },
         {
           "answer": "stage",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "bleak",
-            "vuggs",
+            "tarse",
+            "glatt",
             "stage"
           ]
         },
@@ -3894,9 +3858,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "crony",
-            "bewig",
+            "tarse",
+            "coign",
+            "abbed",
             "brown"
           ]
         },
@@ -3905,43 +3869,40 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "clash",
-            "fisks",
+            "tarse",
+            "schul",
+            "flask",
             "glass"
           ]
         },
         {
           "answer": "showy",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
-            "kyack",
-            "hewgh",
+            "shock",
             "showy"
           ]
         },
         {
           "answer": "feral",
           "solved": true,
-          "guesses": 5,
+          "guesses": 2,
           "words": [
-            "sater",
-            "beare",
-            "gilpy",
-            "gonof",
+            "tarse",
             "feral"
           ]
         },
         {
           "answer": "stuck",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "chino",
+            "tarse",
+            "pinot",
+            "bludy",
             "stuck"
           ]
         },
@@ -3950,20 +3911,19 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "clump",
+            "tarse",
+            "ampul",
             "pause"
           ]
         },
         {
           "answer": "crack",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "gilpy",
-            "chowk",
+            "clype",
             "crack"
           ]
         },
@@ -3972,9 +3932,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "fling",
+            "whiff",
             "finch"
           ]
         },
@@ -3983,31 +3943,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "nisus",
-            "boppy",
+            "tarse",
+            "slosh",
+            "abaft",
             "plush"
           ]
         },
         {
           "answer": "chase",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "lense",
-            "chump",
+            "tarse",
+            "beach",
             "chase"
           ]
         },
         {
           "answer": "grill",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "gulfs",
+            "tarse",
+            "coign",
             "grill"
           ]
         },
@@ -4016,8 +3974,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "crony",
+            "tarse",
+            "coign",
             "crown"
           ]
         },
@@ -4026,19 +3984,18 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "tinto",
+            "tarse",
+            "ratio",
             "ratty"
           ]
         },
         {
           "answer": "relax",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "beare",
-            "gilpy",
+            "tarse",
+            "medal",
             "relax"
           ]
         },
@@ -4047,7 +4004,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
             "civil"
           ]
@@ -4055,11 +4012,10 @@
         {
           "answer": "uncle",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "onely",
+            "tarse",
+            "dinlo",
             "uncle"
           ]
         },
@@ -4068,32 +4024,30 @@
           "solved": true,
           "guesses": 5,
           "words": [
-            "sater",
-            "crony",
-            "brool",
-            "ekdam",
+            "tarse",
+            "coign",
+            "flood",
+            "brook",
             "broom"
           ]
         },
         {
           "answer": "snarl",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "chark",
-            "malwa",
+            "tarse",
+            "chank",
             "snarl"
           ]
         },
         {
           "answer": "jerky",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "dance",
+            "tarse",
+            "conky",
             "jerky"
           ]
         },
@@ -4102,9 +4056,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "aloin",
-            "brack",
+            "tarse",
+            "colin",
+            "bland",
             "blank"
           ]
         },
@@ -4113,8 +4067,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "skimp",
+            "tarse",
+            "amped",
             "taker"
           ]
         },
@@ -4123,40 +4077,41 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "winch",
+            "tarse",
+            "chief",
             "shrew"
           ]
         },
         {
           "answer": "eying",
           "solved": true,
-          "guesses": 4,
+          "guesses": 5,
           "words": [
-            "sater",
-            "deign",
-            "mokky",
+            "tarse",
+            "dinlo",
+            "begin",
+            "eking",
             "eying"
           ]
         },
         {
           "answer": "raven",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "reman",
+            "tarse",
+            "pigly",
+            "mikva",
             "raven"
           ]
         },
         {
           "answer": "block",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "boffo",
             "block"
           ]
         },
@@ -4165,20 +4120,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "whirl",
+            "tarse",
+            "dinlo",
+            "hejab",
             "wedge"
           ]
         },
         {
           "answer": "world",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "gulph",
+            "tarse",
+            "cymol",
             "world"
           ]
         },
@@ -4187,19 +4141,20 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "tunic",
-            "hodja",
+            "tarse",
+            "cutin",
+            "dight",
             "haunt"
           ]
         },
         {
           "answer": "sweet",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "whelp",
+            "tarse",
+            "peels",
+            "sheet",
             "sweet"
           ]
         },
@@ -4208,9 +4163,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "modin",
-            "levin",
+            "tarse",
+            "dinlo",
+            "given",
             "vixen"
           ]
         },
@@ -4219,9 +4174,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "colin",
-            "buddy",
+            "tarse",
+            "litho",
+            "mouth",
             "youth"
           ]
         },
@@ -4230,19 +4185,20 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
-            "chawk",
+            "cawks",
             "spoof"
           ]
         },
         {
           "answer": "humor",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "fichu",
+            "tarse",
+            "coign",
+            "flood",
             "humor"
           ]
         },
@@ -4251,30 +4207,30 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "onely",
+            "tarse",
+            "dinlo",
+            "begun",
             "enemy"
           ]
         },
         {
           "answer": "rumba",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "brond",
-            "regma",
             "rumba"
           ]
         },
         {
           "answer": "fetch",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "fiche",
+            "tarse",
+            "doilt",
+            "jetty",
             "fetch"
           ]
         },
@@ -4283,53 +4239,51 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "bolet",
+            "tarse",
+            "doilt",
             "often"
           ]
         },
         {
           "answer": "flank",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "aloin",
-            "brack",
-            "spiff",
+            "tarse",
+            "colin",
+            "bland",
             "flank"
           ]
         },
         {
           "answer": "needy",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "deign",
+            "tarse",
+            "dinlo",
+            "unfed",
             "needy"
           ]
         },
         {
           "answer": "heavy",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "genae",
-            "lynch",
-            "cudda",
+            "tarse",
+            "medal",
+            "beach",
             "heavy"
           ]
         },
         {
           "answer": "thong",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "colin",
-            "hough",
+            "tarse",
+            "ching",
             "thong"
           ]
         },
@@ -4338,8 +4292,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "dicto",
+            "tarse",
+            "litho",
             "motif"
           ]
         },
@@ -4348,8 +4302,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "tunic",
+            "tarse",
+            "cutin",
             "waltz"
           ]
         },
@@ -4358,9 +4312,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "beare",
-            "raked",
+            "tarse",
+            "medal",
+            "abaci",
             "break"
           ]
         },
@@ -4369,9 +4323,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "chino",
-            "poyou",
+            "tarse",
+            "pinot",
+            "sloth",
             "sooty"
           ]
         },
@@ -4380,9 +4334,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "puffy",
+            "bluff",
             "lumpy"
           ]
         },
@@ -4391,20 +4345,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "clash",
-            "septs",
+            "tarse",
+            "schul",
+            "clasp",
             "class"
           ]
         },
         {
           "answer": "rhino",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "crony",
-            "humid",
+            "tarse",
+            "coign",
             "rhino"
           ]
         },
@@ -4413,20 +4366,18 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "clung",
+            "tarse",
+            "gulch",
             "eagle"
           ]
         },
         {
           "answer": "tramp",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "tarot",
-            "drail",
-            "macka",
+            "tarse",
+            "licit",
             "tramp"
           ]
         },
@@ -4435,8 +4386,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "resue",
+            "tarse",
+            "reuse",
             "rouse"
           ]
         },
@@ -4445,62 +4396,56 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "deign",
+            "tarse",
+            "dinlo",
             "begin"
           ]
         },
         {
           "answer": "tease",
           "solved": true,
-          "guesses": 3,
+          "guesses": 2,
           "words": [
-            "sater",
-            "asset",
+            "tarse",
             "tease"
           ]
         },
         {
           "answer": "party",
           "solved": true,
-          "guesses": 4,
+          "guesses": 2,
           "words": [
-            "sater",
-            "troat",
-            "alway",
+            "tarse",
             "party"
           ]
         },
         {
           "answer": "knife",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "whoof",
+            "tarse",
+            "dinlo",
             "knife"
           ]
         },
         {
           "answer": "frisk",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "priss",
-            "biffo",
+            "tarse",
+            "bucko",
             "frisk"
           ]
         },
         {
           "answer": "agate",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "leach",
-            "above",
+            "tarse",
+            "alang",
             "agate"
           ]
         },
@@ -4509,8 +4454,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "nisus",
+            "tarse",
+            "pinol",
             "bosom"
           ]
         },
@@ -4519,20 +4464,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "dicto",
-            "haith",
+            "tarse",
+            "litho",
+            "abbed",
             "butch"
           ]
         },
         {
           "answer": "trust",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "trist",
-            "aguey",
+            "tarse",
+            "truss",
             "trust"
           ]
         },
@@ -4541,52 +4485,50 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "dente",
-            "holey",
+            "tarse",
+            "doilt",
+            "jetty",
             "hefty"
           ]
         },
         {
           "answer": "tulip",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "colin",
+            "tarse",
+            "ching",
+            "timid",
             "tulip"
           ]
         },
         {
           "answer": "biome",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "pulmo",
+            "tarse",
+            "dinlo",
             "biome"
           ]
         },
         {
           "answer": "trail",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "tarot",
-            "drail",
+            "tarse",
+            "licit",
             "trail"
           ]
         },
         {
           "answer": "reign",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "hongi",
+            "tarse",
+            "lined",
             "reign"
           ]
         },
@@ -4595,8 +4537,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "lordy",
+            "tarse",
+            "dinlo",
             "randy"
           ]
         },
@@ -4605,31 +4547,29 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "poilu",
+            "tarse",
+            "mooli",
             "pulse"
           ]
         },
         {
           "answer": "beech",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "deign",
-            "blech",
+            "tarse",
+            "dinlo",
             "beech"
           ]
         },
         {
           "answer": "envoy",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "onely",
-            "javas",
+            "tarse",
+            "dinlo",
+            "coven",
             "envoy"
           ]
         },
@@ -4638,9 +4578,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "globy",
+            "tarse",
+            "dinlo",
+            "bedew",
             "elegy"
           ]
         },
@@ -4649,8 +4589,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "terce",
+            "tarse",
+            "acing",
             "crate"
           ]
         },
@@ -4659,7 +4599,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
             "login"
           ]
@@ -4667,11 +4607,10 @@
         {
           "answer": "stray",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "karat",
-            "wispy",
+            "tarse",
+            "apays",
             "stray"
           ]
         },
@@ -4680,7 +4619,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
             "scowl"
           ]
@@ -4690,29 +4629,29 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "ghest",
+            "tarse",
+            "ching",
             "exist"
           ]
         },
         {
           "answer": "crept",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "terce",
+            "tarse",
+            "rouet",
+            "erect",
             "crept"
           ]
         },
         {
           "answer": "pride",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "peery",
-            "gundi",
+            "tarse",
+            "poind",
             "pride"
           ]
         },
@@ -4721,8 +4660,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "deign",
+            "tarse",
+            "dinlo",
             "diode"
           ]
         },
@@ -4731,22 +4670,20 @@
           "solved": true,
           "guesses": 5,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "ungod",
-            "whump",
+            "bumpy",
+            "awful",
             "wound"
           ]
         },
         {
           "answer": "mouth",
           "solved": true,
-          "guesses": 5,
+          "guesses": 3,
           "words": [
-            "sater",
-            "colin",
-            "buddy",
-            "omega",
+            "tarse",
+            "litho",
             "mouth"
           ]
         },
@@ -4755,19 +4692,18 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "clash",
+            "tarse",
+            "planc",
             "assay"
           ]
         },
         {
           "answer": "annex",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "bilgy",
-            "panna",
+            "tarse",
+            "medal",
             "annex"
           ]
         },
@@ -4776,9 +4712,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "pulmo",
+            "tarse",
+            "dinlo",
+            "chime",
             "imbue"
           ]
         },
@@ -4787,52 +4723,52 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "frowy",
+            "tarse",
+            "dinlo",
+            "awful",
             "field"
           ]
         },
         {
           "answer": "sower",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "sweep",
+            "tarse",
+            "sweir",
+            "sewer",
             "sower"
           ]
         },
         {
           "answer": "learn",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "beare",
-            "lymph",
+            "tarse",
+            "medal",
             "learn"
           ]
         },
         {
           "answer": "stick",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "chino",
+            "tarse",
+            "pinot",
+            "calfs",
             "stick"
           ]
         },
         {
           "answer": "clack",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "aloin",
-            "macka",
-            "biffo",
+            "tarse",
+            "colin",
+            "chalk",
             "clack"
           ]
         },
@@ -4841,30 +4777,28 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "aloin",
+            "tarse",
+            "colin",
             "along"
           ]
         },
         {
           "answer": "meant",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "leach",
-            "enemy",
+            "tarse",
+            "penal",
             "meant"
           ]
         },
         {
           "answer": "sloth",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "chino",
-            "aloud",
+            "tarse",
+            "pinot",
             "sloth"
           ]
         },
@@ -4873,31 +4807,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "skimp",
+            "cluck",
             "clump"
           ]
         },
         {
           "answer": "badge",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "clung",
-            "bifid",
+            "tarse",
+            "gulch",
             "badge"
           ]
         },
         {
           "answer": "duchy",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "miked",
             "duchy"
           ]
         },
@@ -4906,9 +4838,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "clash",
-            "beigy",
+            "tarse",
+            "schul",
+            "amass",
             "amiss"
           ]
         },
@@ -4917,7 +4849,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
             "ovoid"
           ]
@@ -4925,18 +4857,20 @@
         {
           "answer": "asset",
           "solved": true,
-          "guesses": 2,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
+            "dwalm",
             "asset"
           ]
         },
         {
           "answer": "steer",
           "solved": true,
-          "guesses": 2,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
+            "ester",
             "steer"
           ]
         },
@@ -4945,21 +4879,20 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "modin",
-            "weeke",
+            "tarse",
+            "dinlo",
+            "unfed",
             "kneed"
           ]
         },
         {
           "answer": "abode",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "genae",
-            "dwalm",
-            "dimbo",
+            "tarse",
+            "gland",
+            "abide",
             "abode"
           ]
         },
@@ -4968,18 +4901,19 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "fiche",
-            "epoxy",
+            "tarse",
+            "doilt",
+            "jetty",
             "petty"
           ]
         },
         {
           "answer": "reset",
           "solved": true,
-          "guesses": 2,
+          "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
+            "ester",
             "reset"
           ]
         },
@@ -4988,7 +4922,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "colin",
             "logic"
           ]
@@ -4996,12 +4930,11 @@
         {
           "answer": "cower",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "dinlo",
-            "romer",
-            "chowk",
+            "tarse",
+            "lined",
+            "whomp",
             "cower"
           ]
         },
@@ -5010,9 +4943,9 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "botch",
-            "fluty",
+            "tarse",
+            "cutin",
+            "aflap",
             "fatty"
           ]
         },
@@ -5021,43 +4954,40 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "whomp",
+            "tarse",
+            "bumph",
             "shear"
           ]
         },
         {
           "answer": "tepee",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "olein",
-            "debud",
+            "tarse",
+            "child",
             "tepee"
           ]
         },
         {
           "answer": "dough",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "goodo",
-            "updry",
+            "bodoh",
             "dough"
           ]
         },
         {
           "answer": "krill",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
-            "crony",
-            "gulfs",
-            "diked",
+            "tarse",
+            "coign",
+            "fauld",
             "krill"
           ]
         },
@@ -5066,7 +4996,7 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
+            "tarse",
             "pinol",
             "synod"
           ]
@@ -5074,12 +5004,11 @@
         {
           "answer": "plump",
           "solved": true,
-          "guesses": 5,
+          "guesses": 4,
           "words": [
-            "sater",
+            "tarse",
             "colin",
-            "puffy",
-            "bleep",
+            "bluff",
             "plump"
           ]
         },
@@ -5088,31 +5017,29 @@
           "solved": true,
           "guesses": 4,
           "words": [
-            "sater",
-            "deign",
-            "onely",
+            "tarse",
+            "dinlo",
+            "coven",
             "ebony"
           ]
         },
         {
           "answer": "media",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "genae",
-            "lynch",
+            "tarse",
+            "medal",
             "media"
           ]
         },
         {
           "answer": "clean",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "genae",
-            "cloud",
+            "tarse",
+            "medal",
             "clean"
           ]
         },
@@ -5121,8 +5048,8 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "lordy",
+            "tarse",
+            "dinlo",
             "rayon"
           ]
         },
@@ -5131,29 +5058,29 @@
           "solved": true,
           "guesses": 3,
           "words": [
-            "sater",
-            "korun",
+            "tarse",
+            "pubic",
             "surly"
           ]
         },
         {
           "answer": "inlay",
           "solved": true,
-          "guesses": 4,
+          "guesses": 3,
           "words": [
-            "sater",
-            "aloin",
-            "gulfy",
+            "tarse",
+            "colin",
             "inlay"
           ]
         },
         {
           "answer": "pecan",
           "solved": true,
-          "guesses": 3,
+          "guesses": 4,
           "words": [
-            "sater",
-            "genae",
+            "tarse",
+            "medal",
+            "began",
             "pecan"
           ]
         }

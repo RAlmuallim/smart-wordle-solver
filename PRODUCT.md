@@ -19,7 +19,7 @@ The playable game now supports an entropy baseline and a locally trained neural-
 ## Operating Context
 
 - The user prefers running the project locally on their own machine.
-- The current implementation uses plain HTML, CSS, and JavaScript in `dist/`, served by a dependency-free Node.js server at `http://127.0.0.1:4173`.
+- The current implementation uses plain HTML, CSS, and JavaScript in `public/`, served by a dependency-free Node.js server at `http://127.0.0.1:4173`.
 - `Start Fivefold.cmd` is the Windows launcher. Its command window owns the server lifetime.
 - Announce commands and their purpose before executing them. Do not silently start servers, open browsers, or interact with the user's apps. Let the user control when the game runs.
 - A private hosted copy exists from earlier development. Local operation is the current preference; further publication requires a user request.
@@ -43,17 +43,17 @@ Current implementation, documented from the source:
 
 ## Evidence on Hand
 
-- `dist/index.html`: existing game screen and instructions; the current game name is Fivefold.
-- `dist/app.js`: game state, solver controls, cancellation, and input handling.
-- `dist/solver-core.js`: shared repeated-letter scoring, exact candidate filtering, entropy ranking, neural features, and browser inference.
-- `dist/solver-worker.js`: background solver work; receives public history only.
-- `tools/generate-training.cjs`, `tools/train.py`, and `dist/neural-model.json`: reproducible supervised training and exported weights.
-- `dist/word-list.js` and `dist/word-list.LICENSE`: bundled guess dictionary and its MIT license, sourced from tabatkins/wordle-list.
-- `dist/styles.css`: existing responsive interface, focus states, and reduced-motion support.
+- `public/index.html`: existing game screen and instructions; the current game name is Fivefold.
+- `public/app.js`: game state, solver controls, cancellation, and input handling.
+- `public/solver-core.js`: shared repeated-letter scoring, exact candidate filtering, entropy ranking, neural features, and browser inference.
+- `public/solver-worker.js`: background solver work; receives public history only.
+- `tools/generate-training.cjs`, `tools/train.py`, and `public/neural-model.json`: reproducible supervised training and exported weights.
+- `public/word-list.js` and `public/word-list.LICENSE`: bundled guess dictionary and its MIT license, sourced from tabatkins/wordle-list.
+- `public/styles.css`: existing responsive interface, focus states, and reduced-motion support.
 - `server.cjs` and `Start Fivefold.cmd`: local execution workflow.
 - `score.test.cjs`: scoring assertions, including a repeated-letter case. These do not establish that the complete browser workflow works.
 - The user has reported failed Enter-key submissions and port conflicts. Reliable input and clear server ownership matter for the current milestone.
-- `dist/benchmark-results.json`: measured local test results, 231/231 wins for each method; entropy 3.42 guesses per win, neural-assisted 3.77. These results apply to the bundled held-out set, not every possible dictionary or official puzzle.
+- `public/benchmark-results.json`: measured local test results, 231/231 wins for each method; entropy 3.42 guesses per win, neural-assisted 3.77. These results apply to the bundled held-out set, not every possible dictionary or official puzzle.
 - `guess.test.cjs` and `solver.test.cjs`: input regressions, worker privacy/cancellation, filtering, deterministic splits, model compatibility, and available Python/JavaScript parity checks. README.md documents reproduction and runtime limits.
 
 ## Product Principles

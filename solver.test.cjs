@@ -1,9 +1,9 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const core = require("./dist/solver-core.js");
-const answers = require("./dist/answers.js");
-const guesses = require("./dist/word-list.js");
+const core = require("./public/solver-core.js");
+const answers = require("./public/answers.js");
+const guesses = require("./public/word-list.js");
 
 assert.equal(answers.length, 2309);
 assert.ok(answers.every(word => guesses.has(word)));
@@ -41,7 +41,7 @@ if (fs.existsSync(metadataPath)) {
   }
 }
 
-const modelPath = path.join(__dirname,"dist/neural-model.json");
+const modelPath = path.join(__dirname,"public/neural-model.json");
 if (fs.existsSync(modelPath)) {
   const model = JSON.parse(fs.readFileSync(modelPath,"utf8"));
   core.validateModel(model,core.fingerprint(answers,[...guesses].sort()));

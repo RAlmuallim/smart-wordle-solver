@@ -2,5 +2,4 @@
 .solver-cache/
 __pycache__/
 .codex/
-.openai/
 .impeccable/

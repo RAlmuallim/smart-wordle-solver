@@ -2,7 +2,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const vm = require("node:vm");
-const answers = require("./dist/answers.js");
+const answers = require("./public/answers.js");
 
 // Exercise the real input/submit handlers without a browser or server.
 function element() {
@@ -47,7 +47,7 @@ function createGame(storage = new Map(), random = 0) {
     }
   });
   for (const file of ["word-list.js", "answers.js", "solver-core.js", "app.js"]) {
-    vm.runInContext(fs.readFileSync(path.join(__dirname, "dist", file), "utf8"), context);
+    vm.runInContext(fs.readFileSync(path.join(__dirname, "public", file), "utf8"), context);
   }
   function press(key, target = focused) {
     let prevented = false;

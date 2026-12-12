@@ -1,6 +1,7 @@
 const WordleCore = (() => {
   const STATES = ["absent", "present", "exact"];
   const POWERS = [1, 3, 9, 27, 81];
+  const NEURAL_SHORTLIST = 50;
   const encode = word => Uint8Array.from(word, letter => letter.charCodeAt(0) - 97);
 
   function pattern(guess, answer) {
@@ -182,21 +183,30 @@ const WordleCore = (() => {
       if (!history.length && opening.has(method)) return { ...opening.get(method), decisionMs: performance.now() - started };
       const state = method === "neural" ? featureState(candidates, answers.length, attemptsLeft) : null;
       const histogram = new Uint16Array(243);
-      const ranking = [];
+      const entropy = index => {
+        histogram.fill(0);
+        const row = patternsFor(index);
+        for (const candidate of indices) histogram[row[candidate]]++;
+        let value = Math.log2(indices.length);
+        for (const count of histogram) value -= nLogN[count] / indices.length;
+        return value;
+      };
+      let pool = [];
       for (let index = 0; index < guesses.length; index++) {
         const word = guesses[index];
         if (played.has(word) || ((candidates.length === 1 || attemptsLeft === 1) && !candidateSet.has(word))) continue;
-        let value = 0;
-        if (method === "neural") value = predict(model, features(word, state));
-        else {
-          histogram.fill(0);
-          const row = patternsFor(index);
-          for (const candidate of indices) histogram[row[candidate]]++;
-          value = Math.log2(indices.length);
-          for (const count of histogram) value -= nLogN[count] / indices.length;
-        }
-        ranking.push({ word, value });
+        pool.push(index);
       }
+      // Neural: the model shortlists the top NEURAL_SHORTLIST guesses, then exact entropy picks among them.
+      if (method === "neural") {
+        const scored = pool.map(index => ({ index, score: predict(model, features(guesses[index], state)) }));
+        scored.sort((a, b) => b.score - a.score);
+        const shortlist = new Set(scored.slice(0, NEURAL_SHORTLIST).map(item => item.index));
+        // Few answers left: also consider each of them, so a winning guess is never pruned.
+        if (indices.length <= NEURAL_SHORTLIST) for (const item of scored) if (candidateSet.has(guesses[item.index])) shortlist.add(item.index);
+        pool = [...shortlist];
+      }
+      const ranking = pool.map(index => ({ word: guesses[index], value: entropy(index) }));
       ranking.sort((a, b) => Math.abs(b.value - a.value) > 1e-9 ? b.value - a.value :
         Number(candidateSet.has(b.word)) - Number(candidateSet.has(a.word)) || a.word.localeCompare(b.word));
       if (!ranking.length) throw new Error("No unplayed guesses remain.");

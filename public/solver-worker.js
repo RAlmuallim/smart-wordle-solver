@@ -13,6 +13,8 @@ const ready = fetch("neural-model.json").then(response => {
   engine = WordleCore.createSolver(ANSWERS, VALID_GUESSES);
   return null;
 });
+// Build the feedback table and cache the opening move before the first click.
+ready.then(() => engine.recommend([], "entropy"));
 
 self.onmessage = async ({ data }) => {
   const { id, type, history, method } = data;
