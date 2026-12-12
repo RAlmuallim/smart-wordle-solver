@@ -10,6 +10,24 @@ Choose a solver and click **Run solver**. **Stop** keeps guesses already made so
 
 **Compare both solvers** plays the same 231 held-out answers with each method. It runs locally, reports progress, and can be stopped. Results include win rate, guesses per win, failures, average warm decision time, and first-decision time. Timing excludes the display pause and model download; results depend on your machine. The comparison leaves the current game intact.
 
+## Results
+
+Benchmark on the 231 held-out test answers (`npm run benchmark`, Node.js, 2026-12-12). Full per-game data: `public/benchmark-results.json`.
+
+| Solver | Wins | Avg guesses | Warm move | First move |
+|---|---|---|---|---|
+| Entropy | 231 / 231 | **3.42** | 8.5 ms | 2.3 s |
+| Neural-assisted | 231 / 231 | 3.45 | 34.9 ms | **80 ms** |
+
+Guesses needed per game:
+
+| Solver | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| Entropy | 6 | 127 | 92 | 6 | 0 |
+| Neural-assisted | 6 | 122 | 95 | 8 | 0 |
+
+Both open with `tarse`. Timings depend on the machine.
+
 ## What the solvers know
 
 Both receive only public guess/feedback history, the common-answer corpus, and the valid-guess dictionary. Neither receives the selected game answer or session storage. The simulator alone scores guesses against a secret answer.
