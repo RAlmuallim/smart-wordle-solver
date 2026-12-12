@@ -3,10 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5efe2">
-  <meta name="description" content="Fivefold — a crisp daily five-letter word game.">
+  <meta name="theme-color" content="#20242c">
+  <meta name="description" content="Fivefold — a five-letter word game with a fresh word every round.">
   <title>Fivefold</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="word-list.js" defer></script>
+  <script src="answers.js" defer></script>
+  <script src="solver-core.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -14,30 +17,59 @@
     <header>
       <a class="brand" href="./" aria-label="Fivefold home">
         <span class="mark" aria-hidden="true"><i>F</i><i>I</i><i>V</i><i>E</i></span>
-        <span>FIVEFOLD<small>Daily word game</small></span>
+        <span>FIVEFOLD<small>Five-letter word game</small></span>
       </a>
-      <button class="new-game" id="new-game" type="button">New word <span aria-hidden="true">↗</span></button>
+      <button class="new-game" id="new-game" type="button">New word <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 7a7 7 0 0 1 11.6-1L20 9M4 15l2.3 3A7 7 0 0 0 17.9 17"/></svg></button>
     </header>
 
+    <div class="play-layout">
     <section class="intro" aria-labelledby="game-title">
-      <p class="eyebrow">A SMALL DAILY RITUAL</p>
-      <h1 id="game-title">Find the word.<br><em>Six tries.</em></h1>
-      <p>Each guess reveals what’s in place, what belongs elsewhere, and what isn’t in today’s word.</p>
+      <h1 id="game-title">Find the word.<br> <em>Six tries.</em></h1>
+      <p>Each guess reveals what’s in place, what belongs elsewhere, and what isn’t in the word.</p>
       <div class="legend" aria-label="Tile color legend">
         <span><i class="dot exact"></i>Exact</span>
         <span><i class="dot present"></i>Elsewhere</span>
         <span><i class="dot absent"></i>Not in word</span>
       </div>
+      <p class="input-hint">Type your guess. Press <kbd>Enter</kbd> to submit.<br>Use your keyboard or the keys below.</p>
     </section>
 
     <section class="game" aria-label="Fivefold game">
       <div class="game-topline">
-        <span id="round-label">TODAY’S PUZZLE</span>
+        <span id="round-label">FRESH PUZZLE</span>
         <span id="attempt-label">GUESS 1 OF 6</span>
       </div>
       <div id="board" class="board" role="grid" aria-label="Guess board"></div>
       <p id="status" class="status" role="status" aria-live="polite">Type a five-letter word</p>
       <div id="keyboard" class="keyboard" aria-label="On-screen keyboard"></div>
+    </section>
+
+    <section class="solver-tools" aria-labelledby="solver-title">
+        <h2 id="solver-title">Let the solver play.</h2>
+        <p>Compare information theory with a trained neural model. Both use only guesses and tile feedback.</p>
+        <label for="solver-method">Solver</label>
+        <select id="solver-method">
+          <option value="entropy">Information theory</option>
+          <option value="neural">Neural-assisted search</option>
+        </select>
+        <div class="solver-actions">
+          <button id="run-solver" class="solver-primary" type="button">Run solver</button>
+          <button id="stop-solver" class="solver-secondary" type="button" disabled>Stop</button>
+        </div>
+        <button id="compare-solvers" class="solver-compare" type="button">Compare both solvers</button>
+        <p id="solver-status" role="status" aria-live="polite">Choose a solver, then run a game.</p>
+        <ol id="solver-log" aria-label="Solver moves"></ol>
+    </section>
+    </div>
+    <section id="benchmark-results" class="benchmark-results" aria-labelledby="benchmark-title" hidden>
+      <h2 id="benchmark-title">Same words. Two approaches.</h2>
+      <p id="benchmark-caption"></p>
+      <div class="table-scroll" role="region" aria-label="Solver benchmark results" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Solver</th><th scope="col">Win rate</th><th scope="col">Guesses / win</th><th scope="col">Failures</th><th scope="col">Warm decision</th><th scope="col">First decision</th></tr></thead>
+          <tbody id="benchmark-body"></tbody>
+        </table>
+      </div>
     </section>
   </main>
 

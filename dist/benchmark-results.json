@@ -1,0 +1,5181 @@
+{
+  "dictionaryId": "9011a7c2",
+  "splitSeed": 42,
+  "testAnswers": [
+    "maize",
+    "grope",
+    "druid",
+    "aptly",
+    "brunt",
+    "dolly",
+    "bunny",
+    "prong",
+    "hello",
+    "sooth",
+    "tacit",
+    "quirk",
+    "wispy",
+    "belie",
+    "agree",
+    "flood",
+    "cacao",
+    "slang",
+    "extol",
+    "nudge",
+    "sushi",
+    "filet",
+    "plaza",
+    "spark",
+    "gummy",
+    "viola",
+    "mount",
+    "small",
+    "skimp",
+    "olive",
+    "shied",
+    "trade",
+    "rogue",
+    "plate",
+    "kebab",
+    "charm",
+    "baler",
+    "ashen",
+    "wrest",
+    "sloop",
+    "snoop",
+    "islet",
+    "trace",
+    "lower",
+    "fussy",
+    "couch",
+    "sheet",
+    "nutty",
+    "buyer",
+    "hater",
+    "stark",
+    "slump",
+    "leggy",
+    "speak",
+    "canny",
+    "gully",
+    "shore",
+    "stuff",
+    "quote",
+    "frond",
+    "inept",
+    "could",
+    "mirth",
+    "anvil",
+    "essay",
+    "brawn",
+    "ether",
+    "pupil",
+    "check",
+    "winch",
+    "yearn",
+    "expel",
+    "width",
+    "fancy",
+    "curvy",
+    "mucus",
+    "madam",
+    "nymph",
+    "karma",
+    "fauna",
+    "stood",
+    "women",
+    "vicar",
+    "prune",
+    "great",
+    "guppy",
+    "girly",
+    "eerie",
+    "melee",
+    "chief",
+    "chaos",
+    "umbra",
+    "modem",
+    "unlit",
+    "crime",
+    "aloud",
+    "filer",
+    "drone",
+    "egret",
+    "visor",
+    "range",
+    "argue",
+    "welch",
+    "kappa",
+    "oaken",
+    "cramp",
+    "swish",
+    "steel",
+    "penal",
+    "wharf",
+    "adept",
+    "which",
+    "stage",
+    "brown",
+    "glass",
+    "showy",
+    "feral",
+    "stuck",
+    "pause",
+    "crack",
+    "finch",
+    "plush",
+    "chase",
+    "grill",
+    "crown",
+    "ratty",
+    "relax",
+    "civil",
+    "uncle",
+    "broom",
+    "snarl",
+    "jerky",
+    "blank",
+    "taker",
+    "shrew",
+    "eying",
+    "raven",
+    "block",
+    "wedge",
+    "world",
+    "haunt",
+    "sweet",
+    "vixen",
+    "youth",
+    "spoof",
+    "humor",
+    "enemy",
+    "rumba",
+    "fetch",
+    "often",
+    "flank",
+    "needy",
+    "heavy",
+    "thong",
+    "motif",
+    "waltz",
+    "break",
+    "sooty",
+    "lumpy",
+    "class",
+    "rhino",
+    "eagle",
+    "tramp",
+    "rouse",
+    "begin",
+    "tease",
+    "party",
+    "knife",
+    "frisk",
+    "agate",
+    "bosom",
+    "butch",
+    "trust",
+    "hefty",
+    "tulip",
+    "biome",
+    "trail",
+    "reign",
+    "randy",
+    "pulse",
+    "beech",
+    "envoy",
+    "elegy",
+    "crate",
+    "login",
+    "stray",
+    "scowl",
+    "exist",
+    "crept",
+    "pride",
+    "diode",
+    "wound",
+    "mouth",
+    "assay",
+    "annex",
+    "imbue",
+    "field",
+    "sower",
+    "learn",
+    "stick",
+    "clack",
+    "along",
+    "meant",
+    "sloth",
+    "clump",
+    "badge",
+    "duchy",
+    "amiss",
+    "ovoid",
+    "asset",
+    "steer",
+    "kneed",
+    "abode",
+    "petty",
+    "reset",
+    "logic",
+    "cower",
+    "fatty",
+    "shear",
+    "tepee",
+    "dough",
+    "krill",
+    "synod",
+    "plump",
+    "ebony",
+    "media",
+    "clean",
+    "rayon",
+    "surly",
+    "inlay",
+    "pecan"
+  ],
+  "timing": "Warm decisions; first-move computation reported separately. Includes filtering and ranking, excludes UI delay and model loading.",
+  "generatedAt": "2026-10-21T12:41:39.252Z",
+  "results": [
+    {
+      "method": "entropy",
+      "games": 231,
+      "wins": 231,
+      "failures": 0,
+      "winRate": 1,
+      "averageGuessesOnWins": 3.4242424242424243,
+      "averageAttempts": 3.4242424242424243,
+      "meanDecisionMs": 11.34586384323641,
+      "coldStartMs": 2356.7392999999997,
+      "details": [
+        {
+          "answer": "maize",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "gulch",
+            "admin",
+            "maize"
+          ]
+        },
+        {
+          "answer": "grope",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "grope"
+          ]
+        },
+        {
+          "answer": "druid",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "druid"
+          ]
+        },
+        {
+          "answer": "aptly",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "aloud",
+            "aptly"
+          ]
+        },
+        {
+          "answer": "brunt",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "biont",
+            "brunt"
+          ]
+        },
+        {
+          "answer": "dolly",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "fjeld",
+            "dolly"
+          ]
+        },
+        {
+          "answer": "bunny",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "funky",
+            "bunny"
+          ]
+        },
+        {
+          "answer": "prong",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "prong"
+          ]
+        },
+        {
+          "answer": "hello",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "cello",
+            "hello"
+          ]
+        },
+        {
+          "answer": "sooth",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "sooth"
+          ]
+        },
+        {
+          "answer": "tacit",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bliny",
+            "tacit"
+          ]
+        },
+        {
+          "answer": "quirk",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "coign",
+            "fauld",
+            "quirk"
+          ]
+        },
+        {
+          "answer": "wispy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "fishy",
+            "wispy"
+          ]
+        },
+        {
+          "answer": "belie",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "belie"
+          ]
+        },
+        {
+          "answer": "agree",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "agree"
+          ]
+        },
+        {
+          "answer": "flood",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "blood",
+            "flood"
+          ]
+        },
+        {
+          "answer": "cacao",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "mincy",
+            "cabal",
+            "cacao"
+          ]
+        },
+        {
+          "answer": "slang",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "planc",
+            "slang"
+          ]
+        },
+        {
+          "answer": "extol",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "doilt",
+            "extol"
+          ]
+        },
+        {
+          "answer": "nudge",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "nudge"
+          ]
+        },
+        {
+          "answer": "sushi",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "music",
+            "sushi"
+          ]
+        },
+        {
+          "answer": "filet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "doilt",
+            "filet"
+          ]
+        },
+        {
+          "answer": "plaza",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "amply",
+            "plaza"
+          ]
+        },
+        {
+          "answer": "spark",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "honky",
+            "spark"
+          ]
+        },
+        {
+          "answer": "gummy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "dumpy",
+            "gummy"
+          ]
+        },
+        {
+          "answer": "viola",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "viola"
+          ]
+        },
+        {
+          "answer": "mount",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "hoing",
+            "count",
+            "mount"
+          ]
+        },
+        {
+          "answer": "small",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "planc",
+            "shall",
+            "small"
+          ]
+        },
+        {
+          "answer": "skimp",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "skiff",
+            "skimp"
+          ]
+        },
+        {
+          "answer": "olive",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "olive"
+          ]
+        },
+        {
+          "answer": "shied",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "speel",
+            "shied"
+          ]
+        },
+        {
+          "answer": "trade",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "trace",
+            "trade"
+          ]
+        },
+        {
+          "answer": "rogue",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "rogue"
+          ]
+        },
+        {
+          "answer": "plate",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "aboma",
+            "elate",
+            "plate"
+          ]
+        },
+        {
+          "answer": "kebab",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "began",
+            "kebab"
+          ]
+        },
+        {
+          "answer": "charm",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "chirl",
+            "charm"
+          ]
+        },
+        {
+          "answer": "baler",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pigly",
+            "baler"
+          ]
+        },
+        {
+          "answer": "ashen",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "sedan",
+            "ashen"
+          ]
+        },
+        {
+          "answer": "wrest",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "crest",
+            "wrest"
+          ]
+        },
+        {
+          "answer": "sloop",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "scowl",
+            "sloop"
+          ]
+        },
+        {
+          "answer": "snoop",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "shown",
+            "snoop"
+          ]
+        },
+        {
+          "answer": "islet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "leeps",
+            "islet"
+          ]
+        },
+        {
+          "answer": "trace",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "trace"
+          ]
+        },
+        {
+          "answer": "lower",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "lover",
+            "lower"
+          ]
+        },
+        {
+          "answer": "fussy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "ships",
+            "bossy",
+            "fussy"
+          ]
+        },
+        {
+          "answer": "couch",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "couch"
+          ]
+        },
+        {
+          "answer": "sheet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "leeps",
+            "sheet"
+          ]
+        },
+        {
+          "answer": "nutty",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hoing",
+            "nutty"
+          ]
+        },
+        {
+          "answer": "buyer",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "breer",
+            "buyer"
+          ]
+        },
+        {
+          "answer": "hater",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "chawl",
+            "hater"
+          ]
+        },
+        {
+          "answer": "stark",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "smart",
+            "stark"
+          ]
+        },
+        {
+          "answer": "slump",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "lupus",
+            "slump"
+          ]
+        },
+        {
+          "answer": "leggy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "bedew",
+            "leggy"
+          ]
+        },
+        {
+          "answer": "speak",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "sedan",
+            "speak"
+          ]
+        },
+        {
+          "answer": "canny",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "mincy",
+            "candy",
+            "canny"
+          ]
+        },
+        {
+          "answer": "gully",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "colin",
+            "badly",
+            "fully",
+            "gully"
+          ]
+        },
+        {
+          "answer": "shore",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pinch",
+            "shore"
+          ]
+        },
+        {
+          "answer": "stuff",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "pouch",
+            "gunky",
+            "stuff"
+          ]
+        },
+        {
+          "answer": "quote",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "build",
+            "quote"
+          ]
+        },
+        {
+          "answer": "frond",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "frond"
+          ]
+        },
+        {
+          "answer": "inept",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "doilt",
+            "abaht",
+            "inept"
+          ]
+        },
+        {
+          "answer": "could",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "could"
+          ]
+        },
+        {
+          "answer": "mirth",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bingy",
+            "mirth"
+          ]
+        },
+        {
+          "answer": "anvil",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "anvil"
+          ]
+        },
+        {
+          "answer": "essay",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "sedan",
+            "essay"
+          ]
+        },
+        {
+          "answer": "brawn",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "brain",
+            "brawn"
+          ]
+        },
+        {
+          "answer": "ether",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "court",
+            "deter",
+            "ether"
+          ]
+        },
+        {
+          "answer": "pupil",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "lipid",
+            "pupil"
+          ]
+        },
+        {
+          "answer": "check",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "beech",
+            "check"
+          ]
+        },
+        {
+          "answer": "winch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "fawns",
+            "winch"
+          ]
+        },
+        {
+          "answer": "yearn",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "weary",
+            "yearn"
+          ]
+        },
+        {
+          "answer": "expel",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "dinlo",
+            "bedew",
+            "excel",
+            "expel"
+          ]
+        },
+        {
+          "answer": "width",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hoing",
+            "width"
+          ]
+        },
+        {
+          "answer": "fancy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "mincy",
+            "fancy"
+          ]
+        },
+        {
+          "answer": "curvy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "cymol",
+            "curry",
+            "curvy"
+          ]
+        },
+        {
+          "answer": "mucus",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "humus",
+            "mucus"
+          ]
+        },
+        {
+          "answer": "madam",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "mincy",
+            "magma",
+            "madam"
+          ]
+        },
+        {
+          "answer": "nymph",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "funky",
+            "nymph"
+          ]
+        },
+        {
+          "answer": "karma",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "lymph",
+            "karma"
+          ]
+        },
+        {
+          "answer": "fauna",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "mincy",
+            "naval",
+            "fauna"
+          ]
+        },
+        {
+          "answer": "stood",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "stood"
+          ]
+        },
+        {
+          "answer": "women",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "emove",
+            "women"
+          ]
+        },
+        {
+          "answer": "vicar",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "chirl",
+            "vicar"
+          ]
+        },
+        {
+          "answer": "prune",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "prune"
+          ]
+        },
+        {
+          "answer": "great",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "alert",
+            "great"
+          ]
+        },
+        {
+          "answer": "guppy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "dumpy",
+            "guppy"
+          ]
+        },
+        {
+          "answer": "girly",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "cymol",
+            "burly",
+            "girly"
+          ]
+        },
+        {
+          "answer": "eerie",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "genio",
+            "eerie"
+          ]
+        },
+        {
+          "answer": "melee",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "fluke",
+            "melee"
+          ]
+        },
+        {
+          "answer": "chief",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "chief"
+          ]
+        },
+        {
+          "answer": "chaos",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "planc",
+            "chaos"
+          ]
+        },
+        {
+          "answer": "umbra",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "rumba",
+            "umbra"
+          ]
+        },
+        {
+          "answer": "modem",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "modem"
+          ]
+        },
+        {
+          "answer": "unlit",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "hoing",
+            "unfit",
+            "unlit"
+          ]
+        },
+        {
+          "answer": "crime",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "crime"
+          ]
+        },
+        {
+          "answer": "aloud",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "afoul",
+            "aloud"
+          ]
+        },
+        {
+          "answer": "filer",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "filer"
+          ]
+        },
+        {
+          "answer": "drone",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "drone"
+          ]
+        },
+        {
+          "answer": "egret",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "beret",
+            "egret"
+          ]
+        },
+        {
+          "answer": "visor",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "chino",
+            "visor"
+          ]
+        },
+        {
+          "answer": "range",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "range"
+          ]
+        },
+        {
+          "answer": "argue",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "drack",
+            "argue"
+          ]
+        },
+        {
+          "answer": "welch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "bedew",
+            "welch"
+          ]
+        },
+        {
+          "answer": "kappa",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "mincy",
+            "kappa"
+          ]
+        },
+        {
+          "answer": "oaken",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "lynch",
+            "oaken"
+          ]
+        },
+        {
+          "answer": "cramp",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "clype",
+            "cramp"
+          ]
+        },
+        {
+          "answer": "swish",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ships",
+            "swish"
+          ]
+        },
+        {
+          "answer": "steel",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "leeps",
+            "sleet",
+            "steel"
+          ]
+        },
+        {
+          "answer": "penal",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "abeng",
+            "penal"
+          ]
+        },
+        {
+          "answer": "wharf",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "chirl",
+            "wharf"
+          ]
+        },
+        {
+          "answer": "adept",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "planc",
+            "adept"
+          ]
+        },
+        {
+          "answer": "which",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "juicy",
+            "which"
+          ]
+        },
+        {
+          "answer": "stage",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "glatt",
+            "stage"
+          ]
+        },
+        {
+          "answer": "brown",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "coign",
+            "abaft",
+            "brown"
+          ]
+        },
+        {
+          "answer": "glass",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "schul",
+            "flask",
+            "glass"
+          ]
+        },
+        {
+          "answer": "showy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "noily",
+            "showy"
+          ]
+        },
+        {
+          "answer": "feral",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "feral"
+          ]
+        },
+        {
+          "answer": "stuck",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "stuck"
+          ]
+        },
+        {
+          "answer": "pause",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ample",
+            "pause"
+          ]
+        },
+        {
+          "answer": "crack",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "brond",
+            "clype",
+            "crack"
+          ]
+        },
+        {
+          "answer": "finch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "fawns",
+            "finch"
+          ]
+        },
+        {
+          "answer": "plush",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ships",
+            "plush"
+          ]
+        },
+        {
+          "answer": "chase",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "beach",
+            "chase"
+          ]
+        },
+        {
+          "answer": "grill",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "grill"
+          ]
+        },
+        {
+          "answer": "crown",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "crown"
+          ]
+        },
+        {
+          "answer": "ratty",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ratio",
+            "ratty"
+          ]
+        },
+        {
+          "answer": "relax",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "medal",
+            "relax"
+          ]
+        },
+        {
+          "answer": "civil",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "civil"
+          ]
+        },
+        {
+          "answer": "uncle",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "uncle"
+          ]
+        },
+        {
+          "answer": "broom",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "coign",
+            "flood",
+            "brook",
+            "broom"
+          ]
+        },
+        {
+          "answer": "snarl",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "honky",
+            "snarl"
+          ]
+        },
+        {
+          "answer": "jerky",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "conky",
+            "jerky"
+          ]
+        },
+        {
+          "answer": "blank",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "bland",
+            "blank"
+          ]
+        },
+        {
+          "answer": "taker",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "abamp",
+            "taker"
+          ]
+        },
+        {
+          "answer": "shrew",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "aulic",
+            "shrew"
+          ]
+        },
+        {
+          "answer": "eying",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "dinlo",
+            "begin",
+            "eking",
+            "eying"
+          ]
+        },
+        {
+          "answer": "raven",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "pigly",
+            "enmew",
+            "raven"
+          ]
+        },
+        {
+          "answer": "block",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "block"
+          ]
+        },
+        {
+          "answer": "wedge",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "hejab",
+            "wedge"
+          ]
+        },
+        {
+          "answer": "world",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "cymol",
+            "world"
+          ]
+        },
+        {
+          "answer": "haunt",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "clift",
+            "dough",
+            "haunt"
+          ]
+        },
+        {
+          "answer": "sweet",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "leeps",
+            "sheet",
+            "sweet"
+          ]
+        },
+        {
+          "answer": "vixen",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "given",
+            "vixen"
+          ]
+        },
+        {
+          "answer": "youth",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "hoing",
+            "mouth",
+            "youth"
+          ]
+        },
+        {
+          "answer": "spoof",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "noily",
+            "champ",
+            "spoof"
+          ]
+        },
+        {
+          "answer": "humor",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "coign",
+            "flood",
+            "humor"
+          ]
+        },
+        {
+          "answer": "enemy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "begun",
+            "enemy"
+          ]
+        },
+        {
+          "answer": "rumba",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "brond",
+            "rumba"
+          ]
+        },
+        {
+          "answer": "fetch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "doilt",
+            "jetty",
+            "fetch"
+          ]
+        },
+        {
+          "answer": "often",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "doilt",
+            "often"
+          ]
+        },
+        {
+          "answer": "flank",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "bland",
+            "flank"
+          ]
+        },
+        {
+          "answer": "needy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "unfed",
+            "needy"
+          ]
+        },
+        {
+          "answer": "heavy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "beach",
+            "heavy"
+          ]
+        },
+        {
+          "answer": "thong",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ching",
+            "thong"
+          ]
+        },
+        {
+          "answer": "motif",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hoing",
+            "motif"
+          ]
+        },
+        {
+          "answer": "waltz",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "clift",
+            "natal",
+            "waltz"
+          ]
+        },
+        {
+          "answer": "break",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "abaca",
+            "break"
+          ]
+        },
+        {
+          "answer": "sooty",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "sooty"
+          ]
+        },
+        {
+          "answer": "lumpy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "bluff",
+            "lumpy"
+          ]
+        },
+        {
+          "answer": "class",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "schul",
+            "clasp",
+            "class"
+          ]
+        },
+        {
+          "answer": "rhino",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "coign",
+            "rhino"
+          ]
+        },
+        {
+          "answer": "eagle",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "gulch",
+            "eagle"
+          ]
+        },
+        {
+          "answer": "tramp",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "clint",
+            "tramp"
+          ]
+        },
+        {
+          "answer": "rouse",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "reuse",
+            "rouse"
+          ]
+        },
+        {
+          "answer": "begin",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "begin"
+          ]
+        },
+        {
+          "answer": "tease",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "tease"
+          ]
+        },
+        {
+          "answer": "party",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "tarse",
+            "party"
+          ]
+        },
+        {
+          "answer": "knife",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "knife"
+          ]
+        },
+        {
+          "answer": "frisk",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bucko",
+            "frisk"
+          ]
+        },
+        {
+          "answer": "agate",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "aboma",
+            "agate"
+          ]
+        },
+        {
+          "answer": "bosom",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "noily",
+            "bosom"
+          ]
+        },
+        {
+          "answer": "butch",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hoing",
+            "butch"
+          ]
+        },
+        {
+          "answer": "trust",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "truss",
+            "trust"
+          ]
+        },
+        {
+          "answer": "hefty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "doilt",
+            "jetty",
+            "hefty"
+          ]
+        },
+        {
+          "answer": "tulip",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "ching",
+            "timid",
+            "tulip"
+          ]
+        },
+        {
+          "answer": "biome",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "biome"
+          ]
+        },
+        {
+          "answer": "trail",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "clint",
+            "trail"
+          ]
+        },
+        {
+          "answer": "reign",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "infer",
+            "reign"
+          ]
+        },
+        {
+          "answer": "randy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bidon",
+            "randy"
+          ]
+        },
+        {
+          "answer": "pulse",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "mooli",
+            "pulse"
+          ]
+        },
+        {
+          "answer": "beech",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "beech"
+          ]
+        },
+        {
+          "answer": "envoy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "emove",
+            "envoy"
+          ]
+        },
+        {
+          "answer": "elegy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "bedew",
+            "elegy"
+          ]
+        },
+        {
+          "answer": "crate",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "abaci",
+            "crate"
+          ]
+        },
+        {
+          "answer": "login",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "login"
+          ]
+        },
+        {
+          "answer": "stray",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "alway",
+            "stray"
+          ]
+        },
+        {
+          "answer": "scowl",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "noily",
+            "scowl"
+          ]
+        },
+        {
+          "answer": "exist",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ahigh",
+            "exist"
+          ]
+        },
+        {
+          "answer": "crept",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "court",
+            "crept"
+          ]
+        },
+        {
+          "answer": "pride",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "poind",
+            "pride"
+          ]
+        },
+        {
+          "answer": "diode",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "dinlo",
+            "diode"
+          ]
+        },
+        {
+          "answer": "wound",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "colin",
+            "bumph",
+            "found",
+            "wound"
+          ]
+        },
+        {
+          "answer": "mouth",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hoing",
+            "mouth"
+          ]
+        },
+        {
+          "answer": "assay",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "planc",
+            "assay"
+          ]
+        },
+        {
+          "answer": "annex",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "medal",
+            "annex"
+          ]
+        },
+        {
+          "answer": "imbue",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "chime",
+            "imbue"
+          ]
+        },
+        {
+          "answer": "field",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "affly",
+            "field"
+          ]
+        },
+        {
+          "answer": "sower",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "swoun",
+            "sower"
+          ]
+        },
+        {
+          "answer": "learn",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "medal",
+            "learn"
+          ]
+        },
+        {
+          "answer": "stick",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "stick"
+          ]
+        },
+        {
+          "answer": "clack",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "chalk",
+            "clack"
+          ]
+        },
+        {
+          "answer": "along",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "along"
+          ]
+        },
+        {
+          "answer": "meant",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "planc",
+            "meant"
+          ]
+        },
+        {
+          "answer": "sloth",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "pouch",
+            "sloth"
+          ]
+        },
+        {
+          "answer": "clump",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "cluck",
+            "clump"
+          ]
+        },
+        {
+          "answer": "badge",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "gulch",
+            "badge"
+          ]
+        },
+        {
+          "answer": "duchy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "duchy"
+          ]
+        },
+        {
+          "answer": "amiss",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "schul",
+            "amass",
+            "amiss"
+          ]
+        },
+        {
+          "answer": "ovoid",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "ovoid"
+          ]
+        },
+        {
+          "answer": "asset",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "admit",
+            "asset"
+          ]
+        },
+        {
+          "answer": "steer",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ester",
+            "steer"
+          ]
+        },
+        {
+          "answer": "kneed",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "unfed",
+            "kneed"
+          ]
+        },
+        {
+          "answer": "abode",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "gland",
+            "abide",
+            "abode"
+          ]
+        },
+        {
+          "answer": "petty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "doilt",
+            "jetty",
+            "petty"
+          ]
+        },
+        {
+          "answer": "reset",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "ester",
+            "reset"
+          ]
+        },
+        {
+          "answer": "logic",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "logic"
+          ]
+        },
+        {
+          "answer": "cower",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "tarse",
+            "dinlo",
+            "womby",
+            "apace",
+            "cower"
+          ]
+        },
+        {
+          "answer": "fatty",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "clift",
+            "fatty"
+          ]
+        },
+        {
+          "answer": "shear",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bumph",
+            "shear"
+          ]
+        },
+        {
+          "answer": "tepee",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "hylic",
+            "tepee"
+          ]
+        },
+        {
+          "answer": "dough",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "bodoh",
+            "dough"
+          ]
+        },
+        {
+          "answer": "krill",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "coign",
+            "fauld",
+            "krill"
+          ]
+        },
+        {
+          "answer": "synod",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "noily",
+            "synod"
+          ]
+        },
+        {
+          "answer": "plump",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "colin",
+            "bluff",
+            "plump"
+          ]
+        },
+        {
+          "answer": "ebony",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "dinlo",
+            "emove",
+            "ebony"
+          ]
+        },
+        {
+          "answer": "media",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "medal",
+            "media"
+          ]
+        },
+        {
+          "answer": "clean",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "medal",
+            "clean"
+          ]
+        },
+        {
+          "answer": "rayon",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bidon",
+            "rayon"
+          ]
+        },
+        {
+          "answer": "surly",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "bumph",
+            "surly"
+          ]
+        },
+        {
+          "answer": "inlay",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "tarse",
+            "colin",
+            "inlay"
+          ]
+        },
+        {
+          "answer": "pecan",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "tarse",
+            "medal",
+            "began",
+            "pecan"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "neural",
+      "games": 231,
+      "wins": 231,
+      "failures": 0,
+      "winRate": 1,
+      "averageGuessesOnWins": 3.7705627705627704,
+      "averageAttempts": 3.7705627705627704,
+      "meanDecisionMs": 36.57502445464991,
+      "coldStartMs": 87.85989999999947,
+      "details": [
+        {
+          "answer": "maize",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "clung",
+            "womby",
+            "maize"
+          ]
+        },
+        {
+          "answer": "grope",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "rorie",
+            "grope"
+          ]
+        },
+        {
+          "answer": "druid",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "gulfs",
+            "druid"
+          ]
+        },
+        {
+          "answer": "aptly",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "aptly"
+          ]
+        },
+        {
+          "answer": "brunt",
+          "solved": true,
+          "guesses": 6,
+          "words": [
+            "sater",
+            "firth",
+            "cruor",
+            "tunny",
+            "buggy",
+            "brunt"
+          ]
+        },
+        {
+          "answer": "dolly",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "dooly",
+            "dolly"
+          ]
+        },
+        {
+          "answer": "bunny",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "bumph",
+            "bunny"
+          ]
+        },
+        {
+          "answer": "prong",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "pagod",
+            "prong"
+          ]
+        },
+        {
+          "answer": "hello",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "blech",
+            "hello"
+          ]
+        },
+        {
+          "answer": "sooth",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chino",
+            "aloud",
+            "sooth"
+          ]
+        },
+        {
+          "answer": "tacit",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "tunic",
+            "tacit"
+          ]
+        },
+        {
+          "answer": "quirk",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "lucid",
+            "quirk"
+          ]
+        },
+        {
+          "answer": "wispy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "nisus",
+            "deoch",
+            "wispy"
+          ]
+        },
+        {
+          "answer": "belie",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "bathe",
+            "belie"
+          ]
+        },
+        {
+          "answer": "agree",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "sater",
+            "agree"
+          ]
+        },
+        {
+          "answer": "flood",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "bemud",
+            "flood"
+          ]
+        },
+        {
+          "answer": "cacao",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "banya",
+            "clomp",
+            "cacao"
+          ]
+        },
+        {
+          "answer": "slang",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chalk",
+            "algin",
+            "slang"
+          ]
+        },
+        {
+          "answer": "extol",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "fiche",
+            "epoxy",
+            "extol"
+          ]
+        },
+        {
+          "answer": "nudge",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "deign",
+            "nudge"
+          ]
+        },
+        {
+          "answer": "sushi",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "pinol",
+            "bluff",
+            "sushi"
+          ]
+        },
+        {
+          "answer": "filet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "olein",
+            "filet"
+          ]
+        },
+        {
+          "answer": "plaza",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "aloin",
+            "macka",
+            "plaza"
+          ]
+        },
+        {
+          "answer": "spark",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chark",
+            "spark"
+          ]
+        },
+        {
+          "answer": "gummy",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "mumph",
+            "midgy",
+            "gummy"
+          ]
+        },
+        {
+          "answer": "viola",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "aloin",
+            "viola"
+          ]
+        },
+        {
+          "answer": "mount",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "duett",
+            "mount"
+          ]
+        },
+        {
+          "answer": "small",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chalk",
+            "small"
+          ]
+        },
+        {
+          "answer": "skimp",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "pinol",
+            "picky",
+            "skimp"
+          ]
+        },
+        {
+          "answer": "olive",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "vouch",
+            "olive"
+          ]
+        },
+        {
+          "answer": "shied",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "plein",
+            "shied"
+          ]
+        },
+        {
+          "answer": "trade",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "terce",
+            "trade"
+          ]
+        },
+        {
+          "answer": "rogue",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "peery",
+            "doing",
+            "rufus",
+            "rogue"
+          ]
+        },
+        {
+          "answer": "plate",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "leach",
+            "peple",
+            "plate"
+          ]
+        },
+        {
+          "answer": "kebab",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "genae",
+            "moldy",
+            "kebab"
+          ]
+        },
+        {
+          "answer": "charm",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "milch",
+            "charm"
+          ]
+        },
+        {
+          "answer": "baler",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "pager",
+            "raker",
+            "belve",
+            "baler"
+          ]
+        },
+        {
+          "answer": "ashen",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "shonk",
+            "ashen"
+          ]
+        },
+        {
+          "answer": "wrest",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "terce",
+            "wrest"
+          ]
+        },
+        {
+          "answer": "sloop",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "pinol",
+            "sloop"
+          ]
+        },
+        {
+          "answer": "snoop",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "pinol",
+            "uncap",
+            "snoop"
+          ]
+        },
+        {
+          "answer": "islet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "union",
+            "islet"
+          ]
+        },
+        {
+          "answer": "trace",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "terce",
+            "trace"
+          ]
+        },
+        {
+          "answer": "lower",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dinlo",
+            "revow",
+            "lower"
+          ]
+        },
+        {
+          "answer": "fussy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "nisus",
+            "chaff",
+            "fussy"
+          ]
+        },
+        {
+          "answer": "couch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "fudgy",
+            "couch"
+          ]
+        },
+        {
+          "answer": "sheet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "whelp",
+            "sheet"
+          ]
+        },
+        {
+          "answer": "nutty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dicto",
+            "arpen",
+            "nutty"
+          ]
+        },
+        {
+          "answer": "buyer",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dinlo",
+            "buffy",
+            "buyer"
+          ]
+        },
+        {
+          "answer": "hater",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chawl",
+            "hater"
+          ]
+        },
+        {
+          "answer": "stark",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "karat",
+            "stark"
+          ]
+        },
+        {
+          "answer": "slump",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "pinol",
+            "slump"
+          ]
+        },
+        {
+          "answer": "leggy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "deign",
+            "leggy"
+          ]
+        },
+        {
+          "answer": "speak",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chank",
+            "speak"
+          ]
+        },
+        {
+          "answer": "canny",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "banya",
+            "child",
+            "canny"
+          ]
+        },
+        {
+          "answer": "gully",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "pully",
+            "bifid",
+            "gully"
+          ]
+        },
+        {
+          "answer": "shore",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "impro",
+            "wench",
+            "shore"
+          ]
+        },
+        {
+          "answer": "stuff",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chino",
+            "daffy",
+            "stuff"
+          ]
+        },
+        {
+          "answer": "quote",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dente",
+            "quich",
+            "quote"
+          ]
+        },
+        {
+          "answer": "frond",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "pagod",
+            "frond"
+          ]
+        },
+        {
+          "answer": "inept",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dente",
+            "whilk",
+            "inept"
+          ]
+        },
+        {
+          "answer": "could",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "duddy",
+            "could"
+          ]
+        },
+        {
+          "answer": "mirth",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "firth",
+            "begem",
+            "mirth"
+          ]
+        },
+        {
+          "answer": "anvil",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "aloin",
+            "anvil"
+          ]
+        },
+        {
+          "answer": "essay",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "lense",
+            "essay"
+          ]
+        },
+        {
+          "answer": "brawn",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "koiwi",
+            "brawn"
+          ]
+        },
+        {
+          "answer": "ether",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "bough",
+            "ether"
+          ]
+        },
+        {
+          "answer": "pupil",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "pudge",
+            "pupil"
+          ]
+        },
+        {
+          "answer": "check",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "plouk",
+            "check"
+          ]
+        },
+        {
+          "answer": "winch",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "fling",
+            "kapow",
+            "winch"
+          ]
+        },
+        {
+          "answer": "yearn",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "beare",
+            "lymph",
+            "yawny",
+            "yearn"
+          ]
+        },
+        {
+          "answer": "expel",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "modin",
+            "blech",
+            "lapje",
+            "expel"
+          ]
+        },
+        {
+          "answer": "width",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "fowth",
+            "width"
+          ]
+        },
+        {
+          "answer": "fancy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "banya",
+            "child",
+            "fancy"
+          ]
+        },
+        {
+          "answer": "curvy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "uvula",
+            "curvy"
+          ]
+        },
+        {
+          "answer": "mucus",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "nisus",
+            "oomph",
+            "mucus"
+          ]
+        },
+        {
+          "answer": "madam",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "banya",
+            "clomp",
+            "madam"
+          ]
+        },
+        {
+          "answer": "nymph",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "bumph",
+            "nymph"
+          ]
+        },
+        {
+          "answer": "karma",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "lordy",
+            "phoca",
+            "karma"
+          ]
+        },
+        {
+          "answer": "fauna",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "banya",
+            "fauna"
+          ]
+        },
+        {
+          "answer": "stood",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "chino",
+            "poyou",
+            "afald",
+            "stood"
+          ]
+        },
+        {
+          "answer": "women",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "modin",
+            "women"
+          ]
+        },
+        {
+          "answer": "vicar",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "broil",
+            "giver",
+            "vicar"
+          ]
+        },
+        {
+          "answer": "prune",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "gundi",
+            "prune"
+          ]
+        },
+        {
+          "answer": "great",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "terce",
+            "aglet",
+            "great"
+          ]
+        },
+        {
+          "answer": "guppy",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "mumph",
+            "puggy",
+            "guppy"
+          ]
+        },
+        {
+          "answer": "girly",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "mirrl",
+            "girly"
+          ]
+        },
+        {
+          "answer": "eerie",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "mungi",
+            "eerie"
+          ]
+        },
+        {
+          "answer": "melee",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "modin",
+            "melee"
+          ]
+        },
+        {
+          "answer": "chief",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "modin",
+            "chill",
+            "chief"
+          ]
+        },
+        {
+          "answer": "chaos",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "clash",
+            "chaos"
+          ]
+        },
+        {
+          "answer": "umbra",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "regma",
+            "umbra"
+          ]
+        },
+        {
+          "answer": "modem",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "modin",
+            "locum",
+            "modem"
+          ]
+        },
+        {
+          "answer": "unlit",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "unlit"
+          ]
+        },
+        {
+          "answer": "crime",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "peery",
+            "doing",
+            "combs",
+            "crime"
+          ]
+        },
+        {
+          "answer": "aloud",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "aloin",
+            "ladoo",
+            "aloud"
+          ]
+        },
+        {
+          "answer": "filer",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dinlo",
+            "fever",
+            "filer"
+          ]
+        },
+        {
+          "answer": "drone",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "doing",
+            "drone"
+          ]
+        },
+        {
+          "answer": "egret",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "thing",
+            "grego",
+            "egret"
+          ]
+        },
+        {
+          "answer": "visor",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "sater",
+            "visor"
+          ]
+        },
+        {
+          "answer": "range",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "larga",
+            "range"
+          ]
+        },
+        {
+          "answer": "argue",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "beare",
+            "argue"
+          ]
+        },
+        {
+          "answer": "welch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "blech",
+            "welch"
+          ]
+        },
+        {
+          "answer": "kappa",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "banya",
+            "guimp",
+            "kappa"
+          ]
+        },
+        {
+          "answer": "oaken",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "cavel",
+            "woopy",
+            "oaken"
+          ]
+        },
+        {
+          "answer": "cramp",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "gilpy",
+            "cramp"
+          ]
+        },
+        {
+          "answer": "swish",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "pinol",
+            "bluff",
+            "swish"
+          ]
+        },
+        {
+          "answer": "steel",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "whelp",
+            "aloft",
+            "steel"
+          ]
+        },
+        {
+          "answer": "penal",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "genae",
+            "penal"
+          ]
+        },
+        {
+          "answer": "wharf",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "milch",
+            "wharf"
+          ]
+        },
+        {
+          "answer": "adept",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "leach",
+            "pownd",
+            "adept"
+          ]
+        },
+        {
+          "answer": "which",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "jacky",
+            "which"
+          ]
+        },
+        {
+          "answer": "stage",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "bleak",
+            "vuggs",
+            "stage"
+          ]
+        },
+        {
+          "answer": "brown",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "bewig",
+            "brown"
+          ]
+        },
+        {
+          "answer": "glass",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "clash",
+            "fisks",
+            "glass"
+          ]
+        },
+        {
+          "answer": "showy",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "pinol",
+            "kyack",
+            "hewgh",
+            "showy"
+          ]
+        },
+        {
+          "answer": "feral",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "beare",
+            "gilpy",
+            "gonof",
+            "feral"
+          ]
+        },
+        {
+          "answer": "stuck",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chino",
+            "stuck"
+          ]
+        },
+        {
+          "answer": "pause",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "clump",
+            "pause"
+          ]
+        },
+        {
+          "answer": "crack",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "brond",
+            "gilpy",
+            "chowk",
+            "crack"
+          ]
+        },
+        {
+          "answer": "finch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "fling",
+            "finch"
+          ]
+        },
+        {
+          "answer": "plush",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "nisus",
+            "boppy",
+            "plush"
+          ]
+        },
+        {
+          "answer": "chase",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "lense",
+            "chump",
+            "chase"
+          ]
+        },
+        {
+          "answer": "grill",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "gulfs",
+            "grill"
+          ]
+        },
+        {
+          "answer": "crown",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "crony",
+            "crown"
+          ]
+        },
+        {
+          "answer": "ratty",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "tinto",
+            "ratty"
+          ]
+        },
+        {
+          "answer": "relax",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "beare",
+            "gilpy",
+            "relax"
+          ]
+        },
+        {
+          "answer": "civil",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "civil"
+          ]
+        },
+        {
+          "answer": "uncle",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "onely",
+            "uncle"
+          ]
+        },
+        {
+          "answer": "broom",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "crony",
+            "brool",
+            "ekdam",
+            "broom"
+          ]
+        },
+        {
+          "answer": "snarl",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chark",
+            "malwa",
+            "snarl"
+          ]
+        },
+        {
+          "answer": "jerky",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "dance",
+            "jerky"
+          ]
+        },
+        {
+          "answer": "blank",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "aloin",
+            "brack",
+            "blank"
+          ]
+        },
+        {
+          "answer": "taker",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "skimp",
+            "taker"
+          ]
+        },
+        {
+          "answer": "shrew",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "winch",
+            "shrew"
+          ]
+        },
+        {
+          "answer": "eying",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "mokky",
+            "eying"
+          ]
+        },
+        {
+          "answer": "raven",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "reman",
+            "raven"
+          ]
+        },
+        {
+          "answer": "block",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "boffo",
+            "block"
+          ]
+        },
+        {
+          "answer": "wedge",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "whirl",
+            "wedge"
+          ]
+        },
+        {
+          "answer": "world",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "gulph",
+            "world"
+          ]
+        },
+        {
+          "answer": "haunt",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "tunic",
+            "hodja",
+            "haunt"
+          ]
+        },
+        {
+          "answer": "sweet",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "whelp",
+            "sweet"
+          ]
+        },
+        {
+          "answer": "vixen",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "modin",
+            "levin",
+            "vixen"
+          ]
+        },
+        {
+          "answer": "youth",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "buddy",
+            "youth"
+          ]
+        },
+        {
+          "answer": "spoof",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "pinol",
+            "chawk",
+            "spoof"
+          ]
+        },
+        {
+          "answer": "humor",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "fichu",
+            "humor"
+          ]
+        },
+        {
+          "answer": "enemy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "onely",
+            "enemy"
+          ]
+        },
+        {
+          "answer": "rumba",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "brond",
+            "regma",
+            "rumba"
+          ]
+        },
+        {
+          "answer": "fetch",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "fiche",
+            "fetch"
+          ]
+        },
+        {
+          "answer": "often",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "bolet",
+            "often"
+          ]
+        },
+        {
+          "answer": "flank",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "aloin",
+            "brack",
+            "spiff",
+            "flank"
+          ]
+        },
+        {
+          "answer": "needy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "deign",
+            "needy"
+          ]
+        },
+        {
+          "answer": "heavy",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "genae",
+            "lynch",
+            "cudda",
+            "heavy"
+          ]
+        },
+        {
+          "answer": "thong",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "hough",
+            "thong"
+          ]
+        },
+        {
+          "answer": "motif",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "dicto",
+            "motif"
+          ]
+        },
+        {
+          "answer": "waltz",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "tunic",
+            "waltz"
+          ]
+        },
+        {
+          "answer": "break",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "beare",
+            "raked",
+            "break"
+          ]
+        },
+        {
+          "answer": "sooty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chino",
+            "poyou",
+            "sooty"
+          ]
+        },
+        {
+          "answer": "lumpy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "puffy",
+            "lumpy"
+          ]
+        },
+        {
+          "answer": "class",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "clash",
+            "septs",
+            "class"
+          ]
+        },
+        {
+          "answer": "rhino",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "crony",
+            "humid",
+            "rhino"
+          ]
+        },
+        {
+          "answer": "eagle",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "clung",
+            "eagle"
+          ]
+        },
+        {
+          "answer": "tramp",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "tarot",
+            "drail",
+            "macka",
+            "tramp"
+          ]
+        },
+        {
+          "answer": "rouse",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "resue",
+            "rouse"
+          ]
+        },
+        {
+          "answer": "begin",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "deign",
+            "begin"
+          ]
+        },
+        {
+          "answer": "tease",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "asset",
+            "tease"
+          ]
+        },
+        {
+          "answer": "party",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "troat",
+            "alway",
+            "party"
+          ]
+        },
+        {
+          "answer": "knife",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "whoof",
+            "knife"
+          ]
+        },
+        {
+          "answer": "frisk",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "priss",
+            "biffo",
+            "frisk"
+          ]
+        },
+        {
+          "answer": "agate",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "leach",
+            "above",
+            "agate"
+          ]
+        },
+        {
+          "answer": "bosom",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "nisus",
+            "bosom"
+          ]
+        },
+        {
+          "answer": "butch",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dicto",
+            "haith",
+            "butch"
+          ]
+        },
+        {
+          "answer": "trust",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "trist",
+            "aguey",
+            "trust"
+          ]
+        },
+        {
+          "answer": "hefty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "dente",
+            "holey",
+            "hefty"
+          ]
+        },
+        {
+          "answer": "tulip",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "tulip"
+          ]
+        },
+        {
+          "answer": "biome",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "pulmo",
+            "biome"
+          ]
+        },
+        {
+          "answer": "trail",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "tarot",
+            "drail",
+            "trail"
+          ]
+        },
+        {
+          "answer": "reign",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "hongi",
+            "reign"
+          ]
+        },
+        {
+          "answer": "randy",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "lordy",
+            "randy"
+          ]
+        },
+        {
+          "answer": "pulse",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "poilu",
+            "pulse"
+          ]
+        },
+        {
+          "answer": "beech",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "blech",
+            "beech"
+          ]
+        },
+        {
+          "answer": "envoy",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "deign",
+            "onely",
+            "javas",
+            "envoy"
+          ]
+        },
+        {
+          "answer": "elegy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "globy",
+            "elegy"
+          ]
+        },
+        {
+          "answer": "crate",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "terce",
+            "crate"
+          ]
+        },
+        {
+          "answer": "login",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "login"
+          ]
+        },
+        {
+          "answer": "stray",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "karat",
+            "wispy",
+            "stray"
+          ]
+        },
+        {
+          "answer": "scowl",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "pinol",
+            "scowl"
+          ]
+        },
+        {
+          "answer": "exist",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "ghest",
+            "exist"
+          ]
+        },
+        {
+          "answer": "crept",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "terce",
+            "crept"
+          ]
+        },
+        {
+          "answer": "pride",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "peery",
+            "gundi",
+            "pride"
+          ]
+        },
+        {
+          "answer": "diode",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "deign",
+            "diode"
+          ]
+        },
+        {
+          "answer": "wound",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "ungod",
+            "whump",
+            "wound"
+          ]
+        },
+        {
+          "answer": "mouth",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "buddy",
+            "omega",
+            "mouth"
+          ]
+        },
+        {
+          "answer": "assay",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "clash",
+            "assay"
+          ]
+        },
+        {
+          "answer": "annex",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "bilgy",
+            "panna",
+            "annex"
+          ]
+        },
+        {
+          "answer": "imbue",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "pulmo",
+            "imbue"
+          ]
+        },
+        {
+          "answer": "field",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "frowy",
+            "field"
+          ]
+        },
+        {
+          "answer": "sower",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "sweep",
+            "sower"
+          ]
+        },
+        {
+          "answer": "learn",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "beare",
+            "lymph",
+            "learn"
+          ]
+        },
+        {
+          "answer": "stick",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "chino",
+            "stick"
+          ]
+        },
+        {
+          "answer": "clack",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "aloin",
+            "macka",
+            "biffo",
+            "clack"
+          ]
+        },
+        {
+          "answer": "along",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "aloin",
+            "along"
+          ]
+        },
+        {
+          "answer": "meant",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "leach",
+            "enemy",
+            "meant"
+          ]
+        },
+        {
+          "answer": "sloth",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "chino",
+            "aloud",
+            "sloth"
+          ]
+        },
+        {
+          "answer": "clump",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "skimp",
+            "clump"
+          ]
+        },
+        {
+          "answer": "badge",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "clung",
+            "bifid",
+            "badge"
+          ]
+        },
+        {
+          "answer": "duchy",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "colin",
+            "miked",
+            "duchy"
+          ]
+        },
+        {
+          "answer": "amiss",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "clash",
+            "beigy",
+            "amiss"
+          ]
+        },
+        {
+          "answer": "ovoid",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "ovoid"
+          ]
+        },
+        {
+          "answer": "asset",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "sater",
+            "asset"
+          ]
+        },
+        {
+          "answer": "steer",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "sater",
+            "steer"
+          ]
+        },
+        {
+          "answer": "kneed",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "modin",
+            "weeke",
+            "kneed"
+          ]
+        },
+        {
+          "answer": "abode",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "genae",
+            "dwalm",
+            "dimbo",
+            "abode"
+          ]
+        },
+        {
+          "answer": "petty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "fiche",
+            "epoxy",
+            "petty"
+          ]
+        },
+        {
+          "answer": "reset",
+          "solved": true,
+          "guesses": 2,
+          "words": [
+            "sater",
+            "reset"
+          ]
+        },
+        {
+          "answer": "logic",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "colin",
+            "logic"
+          ]
+        },
+        {
+          "answer": "cower",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "dinlo",
+            "romer",
+            "chowk",
+            "cower"
+          ]
+        },
+        {
+          "answer": "fatty",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "botch",
+            "fluty",
+            "fatty"
+          ]
+        },
+        {
+          "answer": "shear",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "whomp",
+            "shear"
+          ]
+        },
+        {
+          "answer": "tepee",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "olein",
+            "debud",
+            "tepee"
+          ]
+        },
+        {
+          "answer": "dough",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "goodo",
+            "updry",
+            "dough"
+          ]
+        },
+        {
+          "answer": "krill",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "crony",
+            "gulfs",
+            "diked",
+            "krill"
+          ]
+        },
+        {
+          "answer": "synod",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "pinol",
+            "synod"
+          ]
+        },
+        {
+          "answer": "plump",
+          "solved": true,
+          "guesses": 5,
+          "words": [
+            "sater",
+            "colin",
+            "puffy",
+            "bleep",
+            "plump"
+          ]
+        },
+        {
+          "answer": "ebony",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "deign",
+            "onely",
+            "ebony"
+          ]
+        },
+        {
+          "answer": "media",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "genae",
+            "lynch",
+            "media"
+          ]
+        },
+        {
+          "answer": "clean",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "genae",
+            "cloud",
+            "clean"
+          ]
+        },
+        {
+          "answer": "rayon",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "lordy",
+            "rayon"
+          ]
+        },
+        {
+          "answer": "surly",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "korun",
+            "surly"
+          ]
+        },
+        {
+          "answer": "inlay",
+          "solved": true,
+          "guesses": 4,
+          "words": [
+            "sater",
+            "aloin",
+            "gulfy",
+            "inlay"
+          ]
+        },
+        {
+          "answer": "pecan",
+          "solved": true,
+          "guesses": 3,
+          "words": [
+            "sater",
+            "genae",
+            "pecan"
+          ]
+        }
+      ]
+    }
+  ],
+  "modelTraining": {
+    "method": "Supervised imitation of normalized entropy scores",
+    "seed": 42,
+    "epochs": 50,
+    "trainRows": 39936,
+    "validationRows": 10112,
+    "validationMSE": 0.008489154279232025,
+    "torchVersion": "2.14.1+cpu",
+    "splitCounts": {
+      "train": 1847,
+      "validation": 231,
+      "test": 231
+    },
+    "generatedGames": {
+      "train": 512,
+      "validation": 64
+    }
+  }
+}
