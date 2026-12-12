@@ -1,5 +1,5 @@
 ---
-name: Fivefold
+name: Smart Wordle Solver
 description: A tactile graphite visual system for a five-letter word game.
 colors:
   surface: "#20242c"
@@ -91,13 +91,13 @@ components:
     textColor: "{colors.ink}"
 ---
 
-# Design System: Fivefold
+# Design System: Smart Wordle Solver
 
 ## Overview
 
 **Creative North Star: "Molded Graphite"**
 
-Molded Graphite gives Fivefold a quiet, tactile working surface: dark graphite, bold pale type, one clear blue submission action, and restrained raised keys around inset letter wells. The user's chosen subtle neumorphism is structural; it makes controls and the board easy to distinguish.
+Molded Graphite gives Smart Wordle Solver a quiet, tactile working surface: dark graphite, bold pale type, one clear blue submission action, and restrained raised keys around inset letter wells. The user's chosen subtle neumorphism is structural; it makes controls and the board easy to distinguish.
 
 The interface uses the local Segoe UI system stack for immediate rendering and familiar Windows text. Color and visible focus communicate state independently of shadow, while feedback arrives without delayed tile reveals.
 

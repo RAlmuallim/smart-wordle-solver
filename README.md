@@ -1,10 +1,10 @@
-# Fivefold: Wordle solver comparison
+# Smart Wordle Solver
 
 A local five-letter word game with two automatic solvers: an information-theory baseline and a small neural model trained to estimate its information-gain scores. The game ships with trained weights, so Python is **not** required to play or compare solvers.
 
 ## Play locally
 
-Double-click `Start Fivefold.cmd`, or run `npm start` (or `node server.cjs`) and open http://127.0.0.1:4173. Keep the server window open while playing; press Ctrl+C in that window to stop it. If the port is occupied, use or stop the original server instead of launching another copy.
+Double-click `Start Wordle Solver.cmd`, or run `npm start` (or `node server.cjs`) and open http://127.0.0.1:4173. Keep the server window open while playing; press Ctrl+C in that window to stop it. If the port is occupied, use or stop the original server instead of launching another copy.
 
 Choose a solver and click **Run solver**. **Stop** keeps guesses already made so you can continue manually. **New word** cancels any pending computation and starts a fresh random puzzle. Human input is disabled during autoplay. The worker builds the feedback-pattern cache in the background as soon as the page loads, so the first entropy move is ready by the time you click; calculations run in a Web Worker so the page stays responsive.
 

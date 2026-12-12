@@ -1,5 +1,5 @@
 {
-  "name": "fivefold",
+  "name": "smart-wordle-solver",
   "private": true,
   "scripts": {
     "start": "node server.cjs --open",

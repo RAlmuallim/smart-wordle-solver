@@ -35,14 +35,14 @@ http.createServer((request, response) => {
   });
 }).on("error", error => {
   if (error.code === "EADDRINUSE") {
-    console.error(`Port ${port} is already in use. If Fivefold is running, open http://${host}:${port}.`);
-    console.error("To restart Fivefold, press Ctrl+C in its original server window, then run the launcher again.");
+    console.error(`Port ${port} is already in use. If Smart Wordle Solver is running, open http://${host}:${port}.`);
+    console.error("To restart Smart Wordle Solver, press Ctrl+C in its original server window, then run the launcher again.");
   } else {
-    console.error(`Could not start Fivefold: ${error.message}`);
+    console.error(`Could not start Smart Wordle Solver: ${error.message}`);
   }
   process.exitCode = 1;
 }).listen(port, host, () => {
   const url = `http://${host}:${port}`;
-  console.log(`Fivefold is running at ${url}`);
+  console.log(`Smart Wordle Solver is running at ${url}`);
   if (process.argv.includes("--open")) spawn("cmd", ["/c", "start", "", url], { detached: true, stdio: "ignore" }).unref();
 });

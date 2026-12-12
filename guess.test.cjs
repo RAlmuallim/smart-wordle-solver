@@ -80,7 +80,7 @@ assert.equal(elements["#attempt-label"].textContent, "GUESS 2 OF 6", "A real wor
 assert.equal(elements["#status"].textContent, "Keep going");
 
 newGame();
-assert.equal(storage.get("fivefold-last-answer"), answers[1], "New word must exclude the previous answer");
+assert.equal(storage.get("wordle-solver-last-answer"), answers[1], "New word must exclude the previous answer");
 type("crane");
 press("Enter");
 assert.equal(elements["#attempt-label"].textContent, "GUESS 2 OF 6", "Enter after New word must submit without resetting");
@@ -95,9 +95,9 @@ assert.equal(elements["#board"].children[2].children.map(tile => tile.textConten
 
 newGame();
 press("Enter");
-assert.equal(storage.get("fivefold-last-answer"), answers[1], "New word must remain Enter-accessible when there is no guess");
+assert.equal(storage.get("wordle-solver-last-answer"), answers[1], "New word must remain Enter-accessible when there is no guess");
 const refreshed = createGame(storage);
-assert.equal(storage.get("fivefold-last-answer"), answers[0], "Refresh must select a different answer");
+assert.equal(storage.get("wordle-solver-last-answer"), answers[0], "Refresh must select a different answer");
 refreshed.type(answers[0]);
 refreshed.press("Enter");
 assert.equal(refreshed.elements["#attempt-label"].textContent, "ROUND COMPLETE");

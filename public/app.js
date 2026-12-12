@@ -19,7 +19,7 @@ if (typeof document !== "undefined") {
   const keyRanks = { absent: 1, present: 2, exact: 3 };
   let answer;
   // Storage can be blocked; the game must still work without it.
-  try { answer = sessionStorage.getItem("fivefold-last-answer"); } catch {}
+  try { answer = sessionStorage.getItem("wordle-solver-last-answer"); } catch {}
   let guesses;
   let current;
   let finished;
@@ -196,7 +196,7 @@ if (typeof document !== "undefined") {
     stopSolver();
     const choices = WORDS.filter(word => word !== answer);
     answer = choices[Math.floor(Math.random() * choices.length)];
-    try { sessionStorage.setItem("fivefold-last-answer", answer); } catch {}
+    try { sessionStorage.setItem("wordle-solver-last-answer", answer); } catch {}
     guesses = [];
     current = "";
     finished = false;
